@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "courseId": "ko-grammar-10",
+  "title": "韩语十课",
+  "audience": "中文母语、具备基本韩文字母拼读能力",
+  "lessons": [
+    {
+      "id": "L01",
+      "number": 1,
+      "title": "韩语的基本句子结构",
+      "summary": "语序、助词和代词特例、动词和形容词原形、이다",
+      "status": "ready",
+      "lessonPath": "content/lessons/lesson-01.json",
+      "quizPath": "content/quizzes/quiz-01.json"
+    },
+    {
+      "id": "L02",
+      "number": 2,
+      "title": "动词与形容词的现在时",
+      "summary": "아요、어요、해요、元音缩合、ㅡ脱落",
+      "status": "ready",
+      "lessonPath": "content/lessons/lesson-02.json",
+      "quizPath": "content/quizzes/quiz-02.json"
+    },
+    {
+      "id": "L03",
+      "number": 3,
+      "title": "名词助词体系",
+      "summary": "은/는、이/가、을/를、에、에서、도、만、의、에게、한테、부터、까지",
+      "status": "planned"
+    },
+    {
+      "id": "L04",
+      "number": 4,
+      "title": "时态与体",
+      "summary": "过去时、将来表达、进行时、完成状态",
+      "status": "planned"
+    },
+    {
+      "id": "L05",
+      "number": 5,
+      "title": "否定句与疑问句",
+      "summary": "안、못、지 않다、지 못하다、아니다",
+      "status": "planned"
+    },
+    {
+      "id": "L06",
+      "number": 6,
+      "title": "不规则动词与形容词",
+      "summary": "ㅂ、ㄷ、ㅅ、르、ㅎ、ㅡ、ㄹ变化",
+      "status": "planned"
+    },
+    {
+      "id": "L07",
+      "number": 7,
+      "title": "敬语与语言等级",
+      "summary": "반말、해요체、합니다체、-시-主体敬语",
+      "status": "planned"
+    },
+    {
+      "id": "L08",
+      "number": 8,
+      "title": "连接词尾与复合句",
+      "summary": "고、아서/어서、지만、면、니까",
+      "status": "planned"
+    },
+    {
+      "id": "L09",
+      "number": 9,
+      "title": "定语与名词化",
+      "summary": "는、은/ㄴ、을/ㄹ、기、는 것",
+      "status": "planned"
+    },
+    {
+      "id": "L10",
+      "number": 10,
+      "title": "常用功能句型与综合应用",
+      "summary": "能力、愿望、义务、许可、推测、请求、尝试",
+      "status": "planned"
+    }
+  ]
+}

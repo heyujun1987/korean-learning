@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "L01",
+  "questions": [
+    {
+      "id": "L01-Q01",
+      "type": "single-choice",
+      "question": "给 저 加主题助词，应选哪一项？",
+      "options": [
+        "은",
+        "는"
+      ],
+      "correctIndex": 1,
+      "explanation": "저 无收音，主题助词用 는，得到 저는。",
+      "tags": [
+        "助词"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q02",
+      "type": "single-choice",
+      "question": "给 학생 加主题助词，应选哪一项？",
+      "options": [
+        "은",
+        "는"
+      ],
+      "correctIndex": 0,
+      "explanation": "학생 有收音，主题助词用 은，得到 학생은。",
+      "tags": [
+        "助词"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q03",
+      "type": "single-choice",
+      "question": "给 친구 加主语助词，应选哪一项？",
+      "options": [
+        "이",
+        "가"
+      ],
+      "correctIndex": 1,
+      "explanation": "친구 无收音，主语助词用 가，得到 친구가。",
+      "tags": [
+        "助词"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q04",
+      "type": "single-choice",
+      "question": "给 날씨 加主语助词，应选哪一项？",
+      "options": [
+        "이",
+        "가"
+      ],
+      "correctIndex": 1,
+      "explanation": "날씨 无收音，主语助词用 가，得到 날씨가。",
+      "tags": [
+        "助词"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q05",
+      "type": "single-choice",
+      "question": "给 책 加宾语助词，应选哪一项？",
+      "options": [
+        "을",
+        "를"
+      ],
+      "correctIndex": 0,
+      "explanation": "책 有收音，宾语助词用 을，得到 책을。",
+      "tags": [
+        "助词"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q06",
+      "type": "single-choice",
+      "question": "给 커피 加宾语助词，应选哪一项？",
+      "options": [
+        "을",
+        "를"
+      ],
+      "correctIndex": 1,
+      "explanation": "커피 无收音，宾语助词用 를，得到 커피를。",
+      "tags": [
+        "助词"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q07",
+      "type": "single-choice",
+      "question": "给 물 加宾语助词，应选哪一项？",
+      "options": [
+        "을",
+        "를"
+      ],
+      "correctIndex": 0,
+      "explanation": "물 有收音，宾语助词用 을，得到 물을。",
+      "tags": [
+        "助词"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q08",
+      "type": "single-choice",
+      "question": "给 음식 加主语助词，应选哪一项？",
+      "options": [
+        "이",
+        "가"
+      ],
+      "correctIndex": 0,
+      "explanation": "음식 有收音，主语助词用 이，得到 음식이。",
+      "tags": [
+        "助词"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q09",
+      "type": "single-choice",
+      "question": "먹다 的词干是？",
+      "options": [
+        "먹",
+        "먹다",
+        "먹어"
+      ],
+      "correctIndex": 0,
+      "explanation": "去掉词典形最后的 다，得到 먹。",
+      "tags": [
+        "词干"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q10",
+      "type": "single-choice",
+      "question": "마시다 的词干是？",
+      "options": [
+        "마셔",
+        "마시",
+        "마시다"
+      ],
+      "correctIndex": 1,
+      "explanation": "去掉词典形最后的 다，得到 마시。",
+      "tags": [
+        "词干"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q11",
+      "type": "single-choice",
+      "question": "공부하다 的词干是？",
+      "options": [
+        "공부",
+        "공부하다",
+        "공부하"
+      ],
+      "correctIndex": 2,
+      "explanation": "去掉词典形最后的 다，得到 공부하。",
+      "tags": [
+        "词干"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q12",
+      "type": "single-choice",
+      "question": "예쁘다 的词干是？",
+      "options": [
+        "예쁘",
+        "예뻐",
+        "예쁘다"
+      ],
+      "correctIndex": 0,
+      "explanation": "去掉词典形最后的 다，得到 예쁘。",
+      "tags": [
+        "词干"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L01-Q13",
+      "type": "single-choice",
+      "question": "어렵다 的词干是？",
+      "options": [
+        "어려",
+        "어렵",
+        "어려워"
+      ],
+      "correctIndex": 1,
+      "explanation": "去掉词典形最后的 다，得到 어렵。",
+      "tags": [
+        "词干"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q14",
+      "type": "single-choice",
+      "question": "학생 的正确判断谓语为？",
+      "options": [
+        "학생이에요",
+        "학생예요"
+      ],
+      "correctIndex": 0,
+      "explanation": "末字有收音，通常接 이에요。",
+      "tags": [
+        "이다"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q15",
+      "type": "single-choice",
+      "question": "의사 的正确判断谓语为？",
+      "options": [
+        "의사이에요",
+        "의사예요"
+      ],
+      "correctIndex": 1,
+      "explanation": "末字无收音，通常接 예요。",
+      "tags": [
+        "이다"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q16",
+      "type": "single-choice",
+      "question": "친구 的正确判断谓语为？",
+      "options": [
+        "친구이에요",
+        "친구예요"
+      ],
+      "correctIndex": 1,
+      "explanation": "末字无收音，通常接 예요。",
+      "tags": [
+        "이다"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q17",
+      "type": "single-choice",
+      "question": "선생님 的正确判断谓语为？",
+      "options": [
+        "선생님이에요",
+        "선생님예요"
+      ],
+      "correctIndex": 0,
+      "explanation": "末字有收音，通常接 이에요。",
+      "tags": [
+        "이다"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q18",
+      "type": "single-choice",
+      "question": "중국 사람 的正确判断谓语为？",
+      "options": [
+        "중국 사람이에요",
+        "중국 사람예요"
+      ],
+      "correctIndex": 0,
+      "explanation": "末字有收音，通常接 이에요。",
+      "tags": [
+        "이다"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q19",
+      "type": "single-choice",
+      "question": "我是学生。 选择合适的韩语表达。",
+      "options": [
+        "저는 학생이에요.",
+        "저는 학생예요.",
+        "저를 학생이에요."
+      ],
+      "correctIndex": 0,
+      "explanation": "저는标主题，학생有收音接 이에요。",
+      "tags": [
+        "造句"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q20",
+      "type": "single-choice",
+      "question": "我喝咖啡。 选择合适的韩语表达。",
+      "options": [
+        "저는 커피가 마셔요.",
+        "저는 마셔요 커피를.",
+        "저는 커피를 마셔요."
+      ],
+      "correctIndex": 2,
+      "explanation": "커피无收音接 를；谓语置于句末。",
+      "tags": [
+        "造句"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q21",
+      "type": "single-choice",
+      "question": "我吃苹果。 选择合适的韩语表达。",
+      "options": [
+        "저는 사과를 먹어요.",
+        "저는 사과을 먹어요.",
+        "저는 사과를 마셔요."
+      ],
+      "correctIndex": 0,
+      "explanation": "사과无收音接 를；먹어요表示吃。",
+      "tags": [
+        "造句"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q22",
+      "type": "single-choice",
+      "question": "我学习韩语。 选择合适的韩语表达。",
+      "options": [
+        "저는 한국어가 공부해요.",
+        "저는 한국어를 공부해요.",
+        "저를 한국어는 공부해요."
+      ],
+      "correctIndex": 1,
+      "explanation": "한국어是宾语，接 를；공부해요表示学习。",
+      "tags": [
+        "造句"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q23",
+      "type": "single-choice",
+      "question": "天气很好。 选择合适的韩语表达。",
+      "options": [
+        "날씨를 좋아요.",
+        "날씨가 좋다예요.",
+        "날씨가 좋아요."
+      ],
+      "correctIndex": 2,
+      "explanation": "天气是主语；形容词直接作谓语。",
+      "tags": [
+        "造句"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q24",
+      "type": "single-choice",
+      "question": "咖啡很贵。 选择合适的韩语表达。",
+      "options": [
+        "커피가 비싸요.",
+        "커피를 비싸요.",
+        "커피가 비싸예요."
+      ],
+      "correctIndex": 0,
+      "explanation": "비싸요本身可作谓语，无需 이다。",
+      "tags": [
+        "造句"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q25",
+      "type": "single-choice",
+      "question": "电影很有趣。 选择合适的韩语表达。",
+      "options": [
+        "영화를 재미있어요.",
+        "영화가 재미있어요.",
+        "영화가 재미있다예요."
+      ],
+      "correctIndex": 1,
+      "explanation": "영화作主语，재미있어요作谓语。",
+      "tags": [
+        "造句"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q26",
+      "type": "single-choice",
+      "question": "我喜欢韩语。 选择合适的韩语表达。",
+      "options": [
+        "저는 한국어를 좋다.",
+        "저는 한국어가 좋아해요.",
+        "저는 한국어를 좋아해요."
+      ],
+      "correctIndex": 2,
+      "explanation": "좋아하다是动词，喜爱的对象可接 를。",
+      "tags": [
+        "造句"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q27",
+      "type": "single-choice",
+      "question": "你是医生吗？（省略主语） 选择合适的韩语表达。",
+      "options": [
+        "의사예요?",
+        "의사이에요?",
+        "의사를 해요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "의사无收音，接 예요；疑问语调即可。",
+      "tags": [
+        "造句"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L01-Q28",
+      "type": "single-choice",
+      "question": "韩语很难。 选择合适的韩语表达。",
+      "options": [
+        "한국어를 어려워요.",
+        "한국어가 어려워요.",
+        "한국어가 어려워예요."
+      ],
+      "correctIndex": 1,
+      "explanation": "한국어作主语，어렵다→어려워요。",
+      "tags": [
+        "造句"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "韩语十课",
+  "short_name": "韩语十课",
+  "lang": "zh-CN",
+  "description": "韩语语法课程、随堂练习与汉字词库",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f7fc",
+  "theme_color": "#f8f7fc",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
