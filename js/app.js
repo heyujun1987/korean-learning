@@ -1,6 +1,6 @@
 import { loadCourse } from './content.js';
 import { button, element, heading, lessonUrl, link, mixed } from './dom.js';
-import { renderLesson } from './lesson.js';
+import { paginateSection, renderLesson } from './lesson.js';
 import { createProgressStore, PROGRESS_KEY, recordAnswer, summarize } from './progress.js';
 import { registerPwa } from './pwa.js';
 import { createQuizSession, renderQuiz } from './quiz.js';
@@ -36,7 +36,8 @@ function home() {
   const position = course.sections.get(progress.resumeSectionId);
   const unfinished = ready.find(item => !progress.completedLessonIds.includes(item.id));
   const resume = position && !progress.completedLessonIds.includes(position.lessonId) ? position : null;
-  const destination = lessonUrl(resume?.lessonId ?? unfinished?.id ?? ready[0]?.id, resume?.section.id);
+  const resumePage = resume ? Math.min(progress.resumePage, paginateSection(resume.section).length) : 1;
+  const destination = lessonUrl(resume?.lessonId ?? unfinished?.id ?? ready[0]?.id, resume?.section.id, resumePage);
   const cta = resume ? '继续学习' : unfinished ? '开始学习第 ' + unfinished.number + ' 课' : '复习课程';
   const courseCards = ready.map(item => {
     const { lesson, quiz } = course.lessons.get(item.id);
@@ -53,8 +54,8 @@ function home() {
         element('span', null, lesson.sections.length + ' 节 · ' + quiz.questions.length + ' 题'),
         link('进入第 ' + item.number + ' 课 →', lessonUrl(item.id), 'button quiet')));
   });
-  const plannedPanel = planned.length ? element('div', { class: 'panel planned-panel' },
-    element('h3', null, '后续课程'),
+  const plannedPanel = planned.length ? element('details', { class: 'panel planned-panel' },
+    element('summary', null, '后续课程 · ' + planned.length + ' 课待编写'),
     element('ol', { class: 'planned-list', start: planned[0].number }, ...planned.map(item =>
       element('li', null,
         element('span', { class: 'planned-number' }, String(item.number).padStart(2, '0')),
@@ -72,7 +73,8 @@ function home() {
         element('h1', { id: 'home-heading' }, course.curriculum.title),
         element('p', null, '面向中文母语者的韩语语法课。从句子结构和常用词形开始，学完就练。'),
         ready.length ? link(cta + ' →', destination, 'button primary') : null,
-        resume ? element('span', { class: 'resume-caption' }, '上次读到　', mixed(resume.section.title)) : null),
+        resume ? element('span', { class: 'resume-caption' },
+          '上次读到　', mixed(resume.section.title), ' · 第 ' + resumePage + ' 页') : null),
       heroArt),
     element('dl', { class: 'stats-grid panel home-stats' },
       stat(totals.completed + ' / ' + entries.length, '已完成课程'),
@@ -96,7 +98,7 @@ function render({ focus = true, imported = false } = {}) {
   if (!course) return;
   stopSpeech();
   store.sync();
-  const [route = '', id, item] = location.hash.slice(1).split('/').filter(Boolean);
+  const [route = '', id, item, pageParam] = location.hash.slice(1).split('/').filter(Boolean);
   const bundle = course.lessons.get(id);
   const active = route === 'vocabulary' ? 'vocabulary' : route === 'progress' || route === 'review' ? 'progress' : 'course';
   for (const anchor of document.querySelectorAll('[data-nav]')) {
@@ -119,14 +121,20 @@ function render({ focus = true, imported = false } = {}) {
         ? bundle.lesson.sections.find(entry => entry.id === item)
         : bundle.lesson.sections.find(entry => entry.id === store.data.resumeSectionId) ?? bundle.lesson.sections[0];
       if (!section) break;
-      if (store.data.resumeSectionId !== section.id) {
+      const pages = paginateSection(section);
+      const requestedPage = item ? Number(pageParam ?? 1)
+        : section.id === store.data.resumeSectionId ? store.data.resumePage : 1;
+      const pageNumber = Number.isSafeInteger(requestedPage)
+        ? Math.max(1, Math.min(requestedPage, pages.length)) : 1;
+      if (store.data.resumeSectionId !== section.id || store.data.resumePage !== pageNumber) {
         store.update(data => {
           if (!data.visitedSectionIds.includes(section.id)) data.visitedSectionIds.push(section.id);
           data.resumeSectionId = section.id;
+          data.resumePage = pageNumber;
         });
       }
       pageLabel = '第 ' + bundle.lesson.number + ' 课';
-      content = renderLesson(bundle, section, store);
+      content = renderLesson(bundle, section, pages, pageNumber, store);
       break;
     }
     case 'quiz':
@@ -170,7 +178,7 @@ function render({ focus = true, imported = false } = {}) {
   document.title = pageLabel === '课程' ? course.curriculum.title : pageLabel + ' · ' + course.curriculum.title;
   main.replaceChildren(content ?? unavailable());
   if (focus) {
-    const target = main.querySelector('h1') ?? main;
+    const target = main.querySelector('#section-heading') ?? main.querySelector('h1') ?? main;
     target.tabIndex = -1;
     target.focus({ preventScroll: true });
     window.scrollTo(0, 0);

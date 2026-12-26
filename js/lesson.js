@@ -1,6 +1,26 @@
 import { button, element, heading, lessonUrl, link, mixed } from './dom.js';
 import { speechButton } from './speech.js';
 
+const tableRowsPerPage = 3;
+
+export function paginateSection(section) {
+  const pages = [];
+  for (const block of section.blocks) {
+    if (block.type !== 'table' || block.rows.length <= tableRowsPerPage) {
+      pages.push({ block });
+      continue;
+    }
+    for (let offset = 0; offset < block.rows.length; offset += tableRowsPerPage) {
+      const rows = block.rows.slice(offset, offset + tableRowsPerPage);
+      pages.push({
+        block: { ...block, rows },
+        rowRange: { first: offset + 1, last: offset + rows.length, total: block.rows.length },
+      });
+    }
+  }
+  return pages;
+}
+
 function renderBlock(block) {
   switch (block.type) {
     case 'text':
@@ -24,12 +44,21 @@ function renderBlock(block) {
   }
 }
 
-export function renderLesson({ lesson, quiz }, section, store) {
+export function renderLesson({ lesson, quiz }, section, pages, pageNumber, store) {
   const { id, sections } = lesson;
   const index = sections.indexOf(section);
   const visited = sections.filter(item => store.data.visitedSectionIds.includes(item.id)).length;
   const complete = store.data.completedLessonIds.includes(id);
-  const sectionLabel = '第 ' + (index + 1) + ' 节';
+  const { block, rowRange } = pages[pageNumber - 1];
+  const previousSection = sections[index - 1];
+  const nextSection = sections[index + 1];
+  const previous = pageNumber > 1
+    ? lessonUrl(id, section.id, pageNumber - 1)
+    : previousSection ? lessonUrl(id, previousSection.id, paginateSection(previousSection).length) : null;
+  const next = pageNumber < pages.length
+    ? lessonUrl(id, section.id, pageNumber + 1)
+    : nextSection ? lessonUrl(id, nextSection.id) : null;
+  const sectionLabel = '第 ' + (index + 1) + ' 节 · 第 ' + pageNumber + ' / ' + pages.length + ' 页';
   const nearest = element('select', { id: 'section-picker' }, ...sections.map((item, position) =>
     element('option', { value: item.id, selected: item === section ? '' : null },
       (position + 1) + ' · ' + item.title)));
@@ -56,27 +85,34 @@ export function renderLesson({ lesson, quiz }, section, store) {
   }, 'button primary');
   if (complete) finish.disabled = true;
 
-  const sectionPanel = element('article', { class: 'panel lesson-panel', 'aria-labelledby': 'section-heading', 'data-section': section.id },
+  const sectionPanel = element('article', {
+    class: 'panel lesson-panel', 'aria-labelledby': 'section-heading',
+    'data-section': section.id, 'data-page': pageNumber, 'data-pages': pages.length,
+  },
     element('header', { class: 'section-heading' },
-      element('p', { class: 'section-kicker' }, sectionLabel + ' / 共 ' + sections.length + ' 节'),
-      element('h2', { id: 'section-heading' }, mixed(section.title))),
-    ...section.blocks.map(renderBlock),
-    element('nav', { class: 'section-actions button-row', 'aria-label': '章节切换' },
-      index > 0 ? link('← 上一节', lessonUrl(id, sections[index - 1].id), 'button') : null,
-      index + 1 < sections.length
-        ? link('下一节 →', lessonUrl(id, sections[index + 1].id), 'button primary')
-        : finish),
-    index === sections.length - 1 ? completion : null);
+      element('p', { id: 'page-counter', class: 'section-kicker' }, sectionLabel),
+      element('h2', { id: 'section-heading', 'aria-describedby': 'page-counter' }, mixed(section.title))),
+    element('div', { class: 'reader-page' },
+      rowRange ? element('p', { class: 'table-range' },
+        '表格第 ' + rowRange.first + '–' + rowRange.last + ' 行，共 ' + rowRange.total + ' 行') : null,
+      renderBlock(block)),
+    element('nav', { class: 'section-actions button-row', 'aria-label': '课文翻页' },
+      previous ? link('← 上一页', previous, 'button') : null,
+      next ? link('下一页 →', next, 'button primary') : finish),
+    next ? null : completion);
 
-  return element('div', null,
+  return element('div', { class: 'reader' },
     heading('第 ' + lesson.number + ' 课　' + lesson.title),
-    element('div', { class: 'lesson-tools button-row' },
-      link('随堂练习 · ' + quiz.questions.length + ' 题', '#/quiz/' + id, 'button primary'),
-      link('本课词汇 · ' + lesson.vocabularyIds.length + ' 词', '#/vocabulary/' + id, 'button'),
-      element('span', { class: 'muted' }, '已浏览 ' + visited + ' / ' + sections.length + ' 节' + (complete ? ' · 已完成' : ''))),
-    element('details', { class: 'panel objectives', open: index === 0 ? '' : null },
-      element('summary', null, '学习目标'),
-      element('ul', null, ...lesson.objectives.map(text => element('li', null, mixed(text))))),
-    element('div', { class: 'section-picker field' }, element('label', { for: 'section-picker' }, '本课章节'), nearest),
-    element('div', { class: 'lesson-grid' }, sectionPanel, sectionNav));
+    element('div', { class: 'reader-toolbar' },
+      element('div', { class: 'section-picker field' }, element('label', { for: 'section-picker' }, '本课章节'), nearest),
+      element('div', { class: 'lesson-tools button-row' },
+        link('随堂练习 · ' + quiz.questions.length + ' 题', '#/quiz/' + id, 'button'),
+        link('本课词汇 · ' + lesson.vocabularyIds.length + ' 词', '#/vocabulary/' + id, 'button'))),
+    element('div', { class: 'lesson-grid' }, sectionPanel,
+      element('aside', { class: 'reader-guide', 'aria-label': '本课学习信息' }, sectionNav,
+        element('details', { class: 'panel objectives' },
+          element('summary', null, '学习目标'),
+          element('ul', null, ...lesson.objectives.map(text => element('li', null, mixed(text))))),
+        element('p', { class: 'muted reader-visited' }, '已浏览 ' + visited + ' / ' + sections.length + ' 节' +
+          (complete ? ' · 已完成' : '')))));
 }

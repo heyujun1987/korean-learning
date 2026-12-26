@@ -10,13 +10,14 @@ const idPatterns = {
 
 export function emptyProgress() {
   return {
-    schemaVersion: 2,
+    schemaVersion: 3,
     courseId,
     completedLessonIds: [],
     bookmarkedVocabularyIds: [],
     questionStats: {},
     visitedSectionIds: [],
     resumeSectionId: null,
+    resumePage: null,
   };
 }
 
@@ -46,11 +47,12 @@ export function parseProgress(raw) {
   } catch {
     throw new Error('学习记录不是有效的 JSON。');
   }
-  if (![1, 2].includes(data?.schemaVersion) || data.courseId !== courseId) {
+  if (![1, 2, 3].includes(data?.schemaVersion) || data.courseId !== courseId) {
     throw new Error('备份的版本或课程不受支持。');
   }
   const baseKeys = ['schemaVersion', 'courseId', 'completedLessonIds', 'bookmarkedVocabularyIds', 'questionStats'];
   const keys = data.schemaVersion === 1 ? baseKeys : [...baseKeys, 'visitedSectionIds', 'resumeSectionId'];
+  if (data.schemaVersion === 3) keys.push('resumePage');
   if (!hasKeys(data, keys) ||
       !validIds(data.completedLessonIds, idPatterns.lesson) ||
       !validIds(data.bookmarkedVocabularyIds, idPatterns.word) ||
@@ -67,10 +69,17 @@ export function parseProgress(raw) {
       throw new Error('题目 ' + id + ' 的统计或时间无效。');
     }
   }
-  if (data.schemaVersion === 1) return { ...emptyProgress(), ...data, schemaVersion: 2 };
+  if (data.schemaVersion === 1) return { ...emptyProgress(), ...data, schemaVersion: 3 };
   if (!validIds(data.visitedSectionIds, idPatterns.section) ||
       (data.resumeSectionId !== null && !data.visitedSectionIds.includes(data.resumeSectionId))) {
     throw new Error('阅读章节或继续学习位置无效。');
+  }
+  if (data.schemaVersion === 2) {
+    return { ...data, schemaVersion: 3, resumePage: data.resumeSectionId === null ? null : 1 };
+  }
+  if (data.resumeSectionId === null ? data.resumePage !== null
+    : !Number.isSafeInteger(data.resumePage) || data.resumePage < 1) {
+    throw new Error('继续阅读页码无效。');
   }
   return data;
 }
@@ -115,6 +124,7 @@ export function mergeProgress(current, incoming) {
     bookmarkedVocabularyIds: [...new Set([...current.bookmarkedVocabularyIds, ...incoming.bookmarkedVocabularyIds])],
     visitedSectionIds: [...new Set([...current.visitedSectionIds, ...incoming.visitedSectionIds])],
     resumeSectionId: current.resumeSectionId ?? incoming.resumeSectionId,
+    resumePage: current.resumeSectionId === null ? incoming.resumePage : current.resumePage,
     questionStats,
   };
 }

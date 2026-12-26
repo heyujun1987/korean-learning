@@ -1,5 +1,5 @@
 // Bump this version whenever a precached program or data file changes.
-const RELEASE = '0.5.0';
+const RELEASE = '0.5.1';
 const prefix = 'ko-grammar-10:' + self.registration.scope + ':';
 const cacheName = prefix + RELEASE;
 const scopedUrl = path => new URL(path, self.registration.scope).href;

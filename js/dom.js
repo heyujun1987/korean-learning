@@ -33,6 +33,6 @@ export function heading(title, description) {
     description ? element('p', null, mixed(description)) : null);
 }
 
-export function lessonUrl(lessonId, sectionId) {
-  return '#/lesson/' + lessonId + (sectionId ? '/' + sectionId : '');
+export function lessonUrl(lessonId, sectionId, page = 1) {
+  return '#/lesson/' + lessonId + (sectionId ? '/' + sectionId + (page > 1 ? '/' + page : '') : '');
 }
