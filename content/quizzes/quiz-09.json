@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "L09",
+  "questions": [
+    {
+      "id": "L09-Q01",
+      "type": "single-choice",
+      "question": "选出「现在正在读的书」中的动词现在定语形。",
+      "options": [
+        "읽는 책",
+        "읽은 책",
+        "읽을 책"
+      ],
+      "correctIndex": 0,
+      "explanation": "읽 + 는 表目前读或常读。읽은 表已读；읽을 指接下来读。",
+      "tags": [
+        "动词现在"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L09-Q02",
+      "type": "single-choice",
+      "question": "「昨天拍的照片」中需要哪个已发生动作的形式？",
+      "options": [
+        "어제 찍는 사진",
+        "어제 찍은 사진",
+        "어제 찍을 사진"
+      ],
+      "correctIndex": 1,
+      "explanation": "찍 有收音，过去定语接 은。어제 和句意也提示拍摄已发生。",
+      "tags": [
+        "动词过去"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L09-Q03",
+      "type": "single-choice",
+      "question": "填空：내일 ___ 영화예요。（是明天要看的电影）",
+      "options": [
+        "보는",
+        "본",
+        "볼"
+      ],
+      "correctIndex": 2,
+      "explanation": "보 + ㄹ → 볼，修饰 영화，说明要看的电影。",
+      "tags": [
+        "动词将来"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L09-Q04",
+      "type": "single-choice",
+      "question": "用 살다 的现在动词定语形表达「住在首尔的朋友」。",
+      "options": [
+        "서울에 사는 친구",
+        "서울에 살는 친구",
+        "서울에 살은 친구"
+      ],
+      "correctIndex": 0,
+      "explanation": "살 末尾的 ㄹ 遇 -는 脱落，得到 사는。",
+      "tags": [
+        "ㄹ 脱落"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L09-Q05",
+      "type": "single-choice",
+      "question": "用 만들다 的已发生定语形式表达「做好的食物」。",
+      "options": [
+        "만드는 음식",
+        "만든 음식",
+        "만들 음식"
+      ],
+      "correctIndex": 1,
+      "explanation": "만들 末尾 ㄹ 遇 ㄴ 脱落。만드 + ㄴ → 만든。",
+      "tags": [
+        "动词过去"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L09-Q06",
+      "type": "single-choice",
+      "question": "表达「大房子」并使用 크다 表示当前性质。",
+      "options": [
+        "크는 집",
+        "크을 집",
+        "큰 집"
+      ],
+      "correctIndex": 2,
+      "explanation": "形容词 크 以元音结尾，当前性质接 ㄴ 成 큰。",
+      "tags": [
+        "形容词"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L09-Q07",
+      "type": "single-choice",
+      "question": "表达「小房间」并使用 작다 的当前定语形。",
+      "options": [
+        "작은 방",
+        "작는 방",
+        "작을 방"
+      ],
+      "correctIndex": 0,
+      "explanation": "작 有收音，形容词的当前定语接 은。작을 可能出现在推测或将来语境。",
+      "tags": [
+        "形容词"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L09-Q08",
+      "type": "single-choice",
+      "question": "用 재미있다 表达「有趣的电影」，哪一种正确？",
+      "options": [
+        "재미있은 영화",
+        "재미있는 영화",
+        "재미있을는 영화"
+      ],
+      "correctIndex": 1,
+      "explanation": "재미있다 含 있다，当前定语常用 재미있는。",
+      "tags": [
+        "特殊现在形"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L09-Q09",
+      "type": "single-choice",
+      "question": "请选择「当学生的朋友」。",
+      "options": [
+        "학생는 친구",
+        "학생인는 친구",
+        "학생인 친구"
+      ],
+      "correctIndex": 2,
+      "explanation": "学生是名词，학생 + 이다 → 학생인，修饰 친구。",
+      "tags": [
+        "名词谓语"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L09-Q10",
+      "type": "single-choice",
+      "question": "用 아니다 表达「不是学生的人」。",
+      "options": [
+        "학생이 아닌 사람",
+        "학생이 아니예요 사람",
+        "학생는 아닌 사람"
+      ],
+      "correctIndex": 0,
+      "explanation": "학생 有收音，接 이。아니다 在人前变成 아닌。",
+      "tags": [
+        "名词否定"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L09-Q11",
+      "type": "single-choice",
+      "question": "写学习计划条目，用 -기 表示「读报」这项活动。",
+      "options": [
+        "신문을 읽어요",
+        "신문 읽기",
+        "신문 읽은"
+      ],
+      "correctIndex": 1,
+      "explanation": "읽 + 기 → 읽기，名词化后可作为计划项目。-어요 是句末形式。",
+      "tags": [
+        "名词化"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L09-Q12",
+      "type": "single-choice",
+      "question": "用 -는 것 表达「我喜欢读书」，选择正确的空格和宾语助词。",
+      "options": [
+        "책을 읽는것을 좋아해요.",
+        "책을 읽는 것를 좋아해요.",
+        "책을 읽는 것을 좋아해요."
+      ],
+      "correctIndex": 2,
+      "explanation": "依存名词 것 之前空格。것 有收音，宾语助词用 을，直接接在 것 后。",
+      "tags": [
+        "名词化"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L09-Q13",
+      "type": "single-choice",
+      "question": "用 듣다 的过去定语形式表达「听过的故事」。",
+      "options": [
+        "들은 이야기",
+        "듣은 이야기",
+        "듣는 이야기"
+      ],
+      "correctIndex": 0,
+      "explanation": "듣 的 ㄷ 在元音 은 前换成 ㄹ，得 들은。듣는 是常见现在定语形。",
+      "tags": [
+        "不规则定语"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

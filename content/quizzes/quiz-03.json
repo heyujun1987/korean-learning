@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "L03",
+  "questions": [
+    {
+      "id": "L03-Q01",
+      "type": "single-choice",
+      "question": "给 학생 加本课所学的主题助词，应选哪一项？",
+      "options": [
+        "학생는",
+        "학생은",
+        "학생가"
+      ],
+      "correctIndex": 1,
+      "explanation": "학생 末音节 생 有收音 ㅇ，主题助词用 은。가 属于另一组。",
+      "tags": [
+        "主题"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L03-Q02",
+      "type": "single-choice",
+      "question": "在「谁来了？朋友来了」中，用主语助词填写 친구___ 왔어요。",
+      "options": [
+        "이",
+        "를",
+        "가"
+      ],
+      "correctIndex": 2,
+      "explanation": "친구 无收音，主语助词用 가。를 是宾语助词。",
+      "tags": [
+        "主语"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L03-Q03",
+      "type": "single-choice",
+      "question": "「我读书」中，把 책 标为 읽다 的宾语。",
+      "options": [
+        "책을 읽어요.",
+        "책이 읽어요.",
+        "책를 읽어요."
+      ],
+      "correctIndex": 0,
+      "explanation": "책 末尾有收音 ㄱ。读的对象接 을；无收音时才用 를。",
+      "tags": [
+        "宾语"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L03-Q04",
+      "type": "single-choice",
+      "question": "「我去学校」中，填写 학교___ 가요。",
+      "options": [
+        "에서",
+        "에",
+        "에게"
+      ],
+      "correctIndex": 1,
+      "explanation": "学校是移动的目的地，使用 에。에서 在此会让学校成为出发地。",
+      "tags": [
+        "去向"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L03-Q05",
+      "type": "single-choice",
+      "question": "「书在图书馆」中，标出书存在的位置。",
+      "options": [
+        "책이 도서관에게 있어요.",
+        "책이 도서관부터 있어요.",
+        "책이 도서관에 있어요."
+      ],
+      "correctIndex": 2,
+      "explanation": "있어요 表存在，地点接 에。에게 通常跟在人物或动物后。",
+      "tags": [
+        "存在地点"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L03-Q06",
+      "type": "single-choice",
+      "question": "用本课的动作地点助词表达「我在图书馆看书」。",
+      "options": [
+        "도서관에서 책을 읽어요.",
+        "도서관의 책을 읽어요.",
+        "도서관에게 책을 읽어요."
+      ],
+      "correctIndex": 0,
+      "explanation": "读书发生在图书馆。에서 表动作地点；의 会把 도서관 的关系连到后面的 책。",
+      "tags": [
+        "动作地点"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L03-Q07",
+      "type": "single-choice",
+      "question": "「三点见」中，给 세 시 加时间点助词。",
+      "options": [
+        "세 시만 만나요.",
+        "세 시에 만나요.",
+        "세 시의 만나요."
+      ],
+      "correctIndex": 1,
+      "explanation": "세 시 是具体钟点，常用 에。만 表限定，의 连接名词。",
+      "tags": [
+        "时间"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L03-Q08",
+      "type": "single-choice",
+      "question": "已说「我看书」。再说「我也看报纸」，把追加助词加在 신문 上。",
+      "options": [
+        "신문만 읽어요.",
+        "신문의 책을 읽어요.",
+        "신문도 읽어요."
+      ],
+      "correctIndex": 2,
+      "explanation": "도 表示也、还。만 会把阅读对象限定为报纸。",
+      "tags": [
+        "追加"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L03-Q09",
+      "type": "single-choice",
+      "question": "用 만 表达「只喝水」，不额外加宾语助词。",
+      "options": [
+        "물만 마셔요.",
+        "물도 마셔요.",
+        "물을 마셔요."
+      ],
+      "correctIndex": 0,
+      "explanation": "물만 把范围限定为水。물도 是也喝水；물을 只标记宾语。",
+      "tags": [
+        "限定"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L03-Q10",
+      "type": "single-choice",
+      "question": "「给朋友发信」中，选择口语助词 한테 的正确位置。",
+      "options": [
+        "편지한테 친구를 보내요.",
+        "친구한테 편지를 보내요.",
+        "친구를 편지한테 보내요."
+      ],
+      "correctIndex": 1,
+      "explanation": "친구 是收件人，接 한테。편지 是发送的对象，接 를。",
+      "tags": [
+        "接受者"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L03-Q11",
+      "type": "single-choice",
+      "question": "用 의 组成「老师的书」。",
+      "options": [
+        "선생님만 책",
+        "선생님도 책",
+        "선생님의 책"
+      ],
+      "correctIndex": 2,
+      "explanation": "의 接在关系的前项 선생님 后，后面的 책 是被修饰的名词。",
+      "tags": [
+        "领属"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L03-Q12",
+      "type": "single-choice",
+      "question": "「从九点到五点工作」中的起点和终点怎么标？",
+      "options": [
+        "아홉 시부터 다섯 시까지 일해요.",
+        "아홉 시까지 다섯 시부터 일해요.",
+        "아홉 시에게 다섯 시도 일해요."
+      ],
+      "correctIndex": 0,
+      "explanation": "부터 表起始，까지 表截止。把它们倒置会改变时间关系。",
+      "tags": [
+        "时间范围"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L03-Q13",
+      "type": "single-choice",
+      "question": "「从首尔去釜山」中，使用本课的空间出发地和范围终点组合。",
+      "options": [
+        "부산에서 서울까지 가요.",
+        "서울에서 부산까지 가요.",
+        "서울도 부산만 가요."
+      ],
+      "correctIndex": 1,
+      "explanation": "서울에서 标出发地，부산까지 标目的范围的终点。把两地倒置会反转方向。",
+      "tags": [
+        "空间范围"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L03-Q14",
+      "type": "single-choice",
+      "question": "把谦称 저 加主语助词 가，选择标准形式。",
+      "options": [
+        "저가",
+        "저는",
+        "제가"
+      ],
+      "correctIndex": 2,
+      "explanation": "第一人称谦称 저 接主格 가 时用 제，得到 제가。저는 是主题形式。",
+      "tags": [
+        "代词特例"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

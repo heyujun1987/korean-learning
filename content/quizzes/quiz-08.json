@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "L08",
+  "questions": [
+    {
+      "id": "L08-Q01",
+      "type": "single-choice",
+      "question": "用 -고 连接「宽敞、安静」，选正确形式。",
+      "options": [
+        "넓어서 조용해요.",
+        "넓고 조용해요.",
+        "넓지만 조용해요."
+      ],
+      "correctIndex": 1,
+      "explanation": "넓 + 고 并列两个形容词。-어서 表原因，-지만 表对比。",
+      "tags": [
+        "并列"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L08-Q02",
+      "type": "single-choice",
+      "question": "用 -고 连接名词谓语「我是学生，朋友是公司职员」。",
+      "options": [
+        "저는 학생고 친구는 회사원이에요.",
+        "저는 학생지만 친구는 회사원이에요.",
+        "저는 학생이고 친구는 회사원이에요."
+      ],
+      "correctIndex": 2,
+      "explanation": "名词谓语 학생이다 的连接形是 학생이고。",
+      "tags": [
+        "并列"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L08-Q03",
+      "type": "single-choice",
+      "question": "用 -아/어서 表达「因为迟到，很抱歉」。",
+      "options": [
+        "늦어서 미안해요.",
+        "늦지만 미안해요.",
+        "늦으면 미안해요."
+      ],
+      "correctIndex": 0,
+      "explanation": "늦 的最后一个元音是 ㅡ，接 어서。-지만 和 -으면 分别表达对比、条件。",
+      "tags": [
+        "原因"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L08-Q04",
+      "type": "single-choice",
+      "question": "用 -아/어서 表达「到图书馆去借书」。",
+      "options": [
+        "도서관에 가지만 책을 빌려요.",
+        "도서관에 가서 책을 빌려요.",
+        "도서관에 가으면 책을 빌려요."
+      ],
+      "correctIndex": 1,
+      "explanation": "가 + 아서 → 가서。借书在到达图书馆之后紧接发生。",
+      "tags": [
+        "连贯动作"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L08-Q05",
+      "type": "single-choice",
+      "question": "用 -아/어서 连接 하다，选正确的常用缩合形。",
+      "options": [
+        "하어서",
+        "하아서",
+        "해서"
+      ],
+      "correctIndex": 2,
+      "explanation": "하다 的连接形式 하여서 可缩合成 해서。题干指定缩合形。",
+      "tags": [
+        "하다 连接"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L08-Q06",
+      "type": "single-choice",
+      "question": "用 -지만 连接「虽然昨日很忙，但今天清闲」。",
+      "options": [
+        "어제는 바빴지만 오늘은 한가해요.",
+        "어제는 바빠서 오늘은 한가해요.",
+        "어제는 바빴으면 오늘은 한가해요."
+      ],
+      "correctIndex": 0,
+      "explanation": "바쁘다 先变为过去形式 바빴，再加 지만 表对比。",
+      "tags": [
+        "对比"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L08-Q07",
+      "type": "single-choice",
+      "question": "填空：저는 학생___ 주말에는 일해요。（虽然是学生）",
+      "options": [
+        "고",
+        "이지만",
+        "으면서"
+      ],
+      "correctIndex": 1,
+      "explanation": "학생 + 이다 接 지만 得 학생이지만。名词要先成为名词谓语。",
+      "tags": [
+        "名词对比"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L08-Q08",
+      "type": "single-choice",
+      "question": "填空：시간이 ___ 같이 공부해요。（如果有时间）",
+      "options": [
+        "있지만",
+        "있어서",
+        "있으면"
+      ],
+      "correctIndex": 2,
+      "explanation": "있다 有收音，接 으면。条件还未被当成已知事实。",
+      "tags": [
+        "条件"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L08-Q09",
+      "type": "single-choice",
+      "question": "词典形 살다 加 -(으)면 时，选正确写法。",
+      "options": [
+        "살면",
+        "살으면",
+        "사면"
+      ],
+      "correctIndex": 0,
+      "explanation": "这个词尾前保留 ㄹ，并用 -면。사면 可以来自别的动词，如 사다。",
+      "tags": [
+        "ㄹ 条件"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L08-Q10",
+      "type": "single-choice",
+      "question": "用 -(으)면 表达「如果冷（춥다）」。",
+      "options": [
+        "춥으면",
+        "추우면",
+        "추으면"
+      ],
+      "correctIndex": 1,
+      "explanation": "춥 的 ㅂ 在此变为 우，得到 추우면。按规则 ㅂ 类推会出错。",
+      "tags": [
+        "不规则条件"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L08-Q11",
+      "type": "single-choice",
+      "question": "用 -(으)니까 提出「路滑，所以请慢慢走」。",
+      "options": [
+        "길이 미끄러우면 천천히 걸으세요.",
+        "길이 미끄럽지만 천천히 걸으세요.",
+        "길이 미끄러우니까 천천히 걸으세요."
+      ],
+      "correctIndex": 2,
+      "explanation": "미끄럽다 变为 미끄러우，再接 니까。前件作为给听者建议的依据。",
+      "tags": [
+        "劝告理由"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L08-Q12",
+      "type": "single-choice",
+      "question": "把「因为下雨而待在家」当作已知事实，用 -아/어서。",
+      "options": [
+        "비가 와서 집에 있어요.",
+        "비가 오면 집에 있어요.",
+        "비가 오지만 집에 있어요."
+      ],
+      "correctIndex": 0,
+      "explanation": "오 + 아서 → 와서。-면 会把下雨设为条件，-지만 会改变前后项关系。",
+      "tags": [
+        "原因和条件"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L08-Q13",
+      "type": "single-choice",
+      "question": "살다 用 -(으)니까 连接，选规范形式。",
+      "options": [
+        "살니까",
+        "사니까",
+        "살으니까"
+      ],
+      "correctIndex": 1,
+      "explanation": "词干末 ㄹ 在这里遇 ㄴ 脱落，再用 니까。살다 的条件形 살면 则保留 ㄹ。",
+      "tags": [
+        "ㄹ 脱落"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

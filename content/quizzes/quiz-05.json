@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "L05",
+  "questions": [
+    {
+      "id": "L05-Q01",
+      "type": "single-choice",
+      "question": "「今天不喝咖啡」使用副词 안，选出正确形式。",
+      "options": [
+        "커피를 안 마셔요.",
+        "커피를안마셔요.",
+        "커피를 아니 마셔요."
+      ],
+      "correctIndex": 0,
+      "explanation": "表示简短否定的 안 和 마셔요 分开写。选项 C 使用的不是题干指定的 안。",
+      "tags": [
+        "短否定"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L05-Q02",
+      "type": "single-choice",
+      "question": "把 읽어요 改成 -지 않다 的现在礼貌形。",
+      "options": [
+        "읽지 안아요",
+        "읽지 않아요",
+        "읽다지 않아요"
+      ],
+      "correctIndex": 1,
+      "explanation": "읽다 去掉 다 得 읽，后接 지，再写 않아요。안아요 若作为单词，是 안다 的礼貌形。",
+      "tags": [
+        "长否定"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L05-Q03",
+      "type": "single-choice",
+      "question": "选出含 공부를 和 안 的「今天不学习」。",
+      "options": [
+        "공부를 해요.",
+        "공부를 안해요.",
+        "공부를 안 해요."
+      ],
+      "correctIndex": 2,
+      "explanation": "공부를 后接不做，副词 안 与 해요 分开写。A 句没有否定。",
+      "tags": [
+        "하다 短否定"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L05-Q04",
+      "type": "single-choice",
+      "question": "「今天因没时间而去不了」中，选择带 못 的正确短否定。",
+      "options": [
+        "오늘은 못 가요.",
+        "오늘은 못가요.",
+        "오늘은 안 가요."
+      ],
+      "correctIndex": 0,
+      "explanation": "못 修饰移动谓语 가요，表示受条件限制。안 가요 单独说时只表达不去。",
+      "tags": [
+        "没法做"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L05-Q05",
+      "type": "single-choice",
+      "question": "把 쓰다 用 -지 못하다 表达为「没法写」。",
+      "options": [
+        "쓰지 않아요",
+        "쓰지 못해요",
+        "쓰지못 해요"
+      ],
+      "correctIndex": 1,
+      "explanation": "쓰 + 지 构成长否定的前部，后面空一格加 못해요。-지 않다 不专门表达条件不足。",
+      "tags": [
+        "没法做"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L05-Q06",
+      "type": "single-choice",
+      "question": "「我不是老师」使用 -이/가 아니에요，选择正确形式。",
+      "options": [
+        "저는 선생님가 아니에요.",
+        "저는 선생님이 아니예요.",
+        "저는 선생님이 아니에요."
+      ],
+      "correctIndex": 2,
+      "explanation": "선생님 有 ㅁ 收音，选 이。标准礼貌形写作 아니에요。",
+      "tags": [
+        "身份否定"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L05-Q07",
+      "type": "single-choice",
+      "question": "用 없다 表达「没有时间」。",
+      "options": [
+        "시간이 없어요.",
+        "시간이 아니에요.",
+        "시간이 있어요."
+      ],
+      "correctIndex": 0,
+      "explanation": "없어요 表不存在或缺少。아니에요 用来否定判断，있어요 表有。",
+      "tags": [
+        "有无"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L05-Q08",
+      "type": "single-choice",
+      "question": "选择「是学生吗？」的正式疑问体。",
+      "options": [
+        "학생입니다.",
+        "학생입니까?",
+        "학생이에요?"
+      ],
+      "correctIndex": 1,
+      "explanation": "입니다 是正式陈述，입니까 是正式疑问。학생이에요? 是日常礼貌体。",
+      "tags": [
+        "正式疑问"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L05-Q09",
+      "type": "single-choice",
+      "question": "想问「在哪里读书？」并使用本课的动作地点助词，选哪句？",
+      "options": [
+        "언제 책을 읽어요?",
+        "어디에 책이 있어요?",
+        "어디에서 책을 읽어요?"
+      ],
+      "correctIndex": 2,
+      "explanation": "어디 问地点，에서 标动作地点。언제 问时间，哪里有书则问的是存在位置。",
+      "tags": [
+        "疑问词"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L05-Q10",
+      "type": "single-choice",
+      "question": "要问「几点见面？」，选择合适句子。",
+      "options": [
+        "몇 시에 만나요?",
+        "왜 만나요?",
+        "누가 만나요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "몇 시 询问具体钟点，接 에。왜 询问原因，누가 问动作主语。",
+      "tags": [
+        "疑问词"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L05-Q11",
+      "type": "single-choice",
+      "question": "对 오늘은 안 가요? 回答「对，今天不去」，选择把否定谓语说清楚的回答。",
+      "options": [
+        "아니요, 가요.",
+        "네, 안 가요.",
+        "네, 갔어요."
+      ],
+      "correctIndex": 1,
+      "explanation": "네 接受提问中的否定内容，后面的 안 가요 确认「不去」。第三项说的是去过。",
+      "tags": [
+        "否定问答"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L05-Q12",
+      "type": "single-choice",
+      "question": "把「昨天不忙」写成 -지 않다 的过去礼貌形。",
+      "options": [
+        "어제는 바쁘지 않아요.",
+        "어제는 바빴지 않아요.",
+        "어제는 바쁘지 않았어요."
+      ],
+      "correctIndex": 2,
+      "explanation": "长否定常把过去标记放在最后的谓语 않다 上，得到 않았어요。",
+      "tags": [
+        "过去长否定"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L05-Q13",
+      "type": "single-choice",
+      "question": "已说明「不会游泳」，下列哪句用 못하다 表达这项技能？",
+      "options": [
+        "저는 수영을 못해요.",
+        "저는 오늘만 수영을 안 해요.",
+        "저는 수영을 해요."
+      ],
+      "correctIndex": 0,
+      "explanation": "技能不行可用合写的 못하다。오늘만 안 해요 只是说今天不做。",
+      "tags": [
+        "能力和意愿"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

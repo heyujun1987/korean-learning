@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "L10",
+  "questions": [
+    {
+      "id": "L10-Q01",
+      "type": "single-choice",
+      "question": "用 -(으)ㄹ 수 있다 表达「我会读韩文」。",
+      "options": [
+        "한글을 읽을 수 있어요.",
+        "한글을 읽어야 해요.",
+        "한글을 읽고 싶어요."
+      ],
+      "correctIndex": 0,
+      "explanation": "읽 有收音，接 을，再分写 수 있어요。另两项分别表达义务和愿望。",
+      "tags": [
+        "能力"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q02",
+      "type": "single-choice",
+      "question": "选出「能做这道菜」中 수 的正确拼写和位置。",
+      "options": [
+        "이 음식을 만들을 수 있어요.",
+        "이 음식을 만들 수 있어요.",
+        "이 음식을 만들수 있어요."
+      ],
+      "correctIndex": 1,
+      "explanation": "만들 已有 ㄹ 收音，保留一个 ㄹ。수 是依存名词，前面留空格。",
+      "tags": [
+        "能力与空格"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q03",
+      "type": "single-choice",
+      "question": "用 수 없다 表达「今天去不了」。",
+      "options": [
+        "오늘은 가 수 없어요.",
+        "오늘은 가도 돼요.",
+        "오늘은 갈 수 없어요."
+      ],
+      "correctIndex": 2,
+      "explanation": "가 + ㄹ → 갈。수 없어요 直接表达无法去。",
+      "tags": [
+        "条件不足"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q04",
+      "type": "single-choice",
+      "question": "表达自己的愿望「我想看电影」。",
+      "options": [
+        "영화를 보고 싶어요.",
+        "영화를 봐야 해요.",
+        "영화를 봐도 돼요."
+      ],
+      "correctIndex": 0,
+      "explanation": "보 + 고 싶어요 表自己的愿望。해야 类结构表义务，돼요 在这里表示许可。",
+      "tags": [
+        "愿望"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q05",
+      "type": "single-choice",
+      "question": "用本课的外显愿望表达，转述朋友想去韩国。",
+      "options": [
+        "친구가 한국에 갈 수 있어요.",
+        "친구가 한국에 가고 싶어 해요.",
+        "친구가 한국에 가야 해요."
+      ],
+      "correctIndex": 1,
+      "explanation": "从他人的言行转述愿望常用 -고 싶어 하다。另两项分别是能去和必须去。",
+      "tags": [
+        "转述愿望"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q06",
+      "type": "single-choice",
+      "question": "选出「今天之内必须交作业」。",
+      "options": [
+        "오늘까지 숙제를 내도 돼요.",
+        "오늘까지 숙제를 내고 싶어요.",
+        "오늘까지 숙제를 내야 해요."
+      ],
+      "correctIndex": 2,
+      "explanation": "내다 的词干 내 和 어야 缩为 내야。해야 组合要求做这件事，까지 标终点。",
+      "tags": [
+        "义务"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q07",
+      "type": "single-choice",
+      "question": "用本课的 하다 结构表达「昨天得早点走」。",
+      "options": [
+        "어제 일찍 가야 했어요.",
+        "어제 일찍 가야 해요.",
+        "어제 일찍 가도 돼요."
+      ],
+      "correctIndex": 0,
+      "explanation": "过去的义务用 했어요 标过去。가야 해요 只是非过去礼貌形式。",
+      "tags": [
+        "过去的义务"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q08",
+      "type": "single-choice",
+      "question": "哪句在问「这里允许拍照吗？」",
+      "options": [
+        "여기에서 사진을 찍을 수 없어요?",
+        "여기에서 사진을 찍어도 돼요?",
+        "여기에서 사진을 찍어 주세요."
+      ],
+      "correctIndex": 1,
+      "explanation": "찍어도 돼요? 问允许与否。찍어 주세요 是请对方拍。",
+      "tags": [
+        "许可"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q09",
+      "type": "single-choice",
+      "question": "用 -면 안 돼요 表达「这里不能吸烟」。",
+      "options": [
+        "여기에서 담배를 피우고 싶어요.",
+        "여기에서 담배를 피워도 돼요.",
+        "여기에서 담배를 피우면 안 돼요."
+      ],
+      "correctIndex": 2,
+      "explanation": "피우 + 면 再接 안 돼요 表做这件事不被允许。피워도 돼요 表允许。",
+      "tags": [
+        "禁止"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q10",
+      "type": "single-choice",
+      "question": "用 -아/어 주세요 表达「请慢慢说」。",
+      "options": [
+        "천천히 말해 주세요.",
+        "천천히 말하고 싶어요.",
+        "천천히 말해도 돼요."
+      ],
+      "correctIndex": 0,
+      "explanation": "말하다 → 말해，后接 주세요，把请求交给听者。",
+      "tags": [
+        "请求"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q11",
+      "type": "single-choice",
+      "question": "用 것 같다 表达「看样子现在正在下雨」。",
+      "options": [
+        "지금 비가 온 것 같아요.",
+        "지금 비가 오는 것 같아요.",
+        "내일 비가 올 것 같아요."
+      ],
+      "correctIndex": 1,
+      "explanation": "当前动作用 오는。온 指已经下过，올 指未来。",
+      "tags": [
+        "推测"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q12",
+      "type": "single-choice",
+      "question": "用 것 같다 表达「天气现在好像很冷」。",
+      "options": [
+        "날씨가 춥는 것 같아요.",
+        "날씨가 추울 것 같아요.",
+        "날씨가 추운 것 같아요."
+      ],
+      "correctIndex": 2,
+      "explanation": "一般形容词当前用 -(으)ㄴ。춥다 的 ㅂ 变 우，추우 + ㄴ → 추운。",
+      "tags": [
+        "推测"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q13",
+      "type": "single-choice",
+      "question": "用 -아/어 보다 请求对方「请尝一尝这道菜」。",
+      "options": [
+        "이 음식을 먹어 보세요.",
+        "이 음식을 먹어도 돼요.",
+        "이 음식을 먹고 싶어요."
+      ],
+      "correctIndex": 0,
+      "explanation": "먹 + 어 后接 보세요，表示试吃。许可和愿望分别是另两个选项。",
+      "tags": [
+        "尝试"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q14",
+      "type": "single-choice",
+      "question": "用尝试的过去式说「试着读过韩语书」。",
+      "options": [
+        "한국어 책을 읽어 주세요.",
+        "한국어 책을 읽어 봤어요.",
+        "한국어 책을 읽을 거예요."
+      ],
+      "correctIndex": 1,
+      "explanation": "읽어 后面的 보다 用过去式 봤어요，报告以往尝试。",
+      "tags": [
+        "尝试的过去"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q15",
+      "type": "single-choice",
+      "question": "图书馆工作人员想用请求语气说「请在这里写名字」。",
+      "options": [
+        "여기에 이름을 쓸 것 같아요.",
+        "여기에서 이름을 쓰고 싶어요.",
+        "여기에서 이름을 써 주세요."
+      ],
+      "correctIndex": 2,
+      "explanation": "에서 标记写字的地点。쓰다 的 ㅡ 脱落得 써，再接表示请求的 주세요。",
+      "tags": [
+        "综合"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L10-Q16",
+      "type": "single-choice",
+      "question": "要表达「如果有时间，我想试着做饭」，选出同时含条件、尝试和愿望的句子。",
+      "options": [
+        "시간이 있으면 요리해 보고 싶어요.",
+        "시간이 없어서 요리해야 해요.",
+        "시간이 있지만 요리하지 못해요."
+      ],
+      "correctIndex": 0,
+      "explanation": "있으면 是条件；요리해 보다 是试着做饭；最后的 -고 싶어요 表愿望。",
+      "tags": [
+        "综合"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

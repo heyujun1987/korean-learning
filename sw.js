@@ -1,5 +1,5 @@
 // Bump this version whenever a precached program or data file changes.
-const RELEASE = '0.5.1';
+const RELEASE = '0.5.2';
 const prefix = 'ko-grammar-10:' + self.registration.scope + ':';
 const cacheName = prefix + RELEASE;
 const scopedUrl = path => new URL(path, self.registration.scope).href;
@@ -60,6 +60,7 @@ self.addEventListener('fetch', event => {
   const url = new URL(event.request.url);
   if (!url.href.startsWith(self.registration.scope)) return;
   url.search = '';
+  url.hash = '';
   const path = url.href.slice(self.registration.scope.length);
   const isShell = shell.includes('./' + path);
   const isCourse = /^content\/(?:lessons\/lesson|quizzes\/quiz)-\d{2}\.json$/.test(path);

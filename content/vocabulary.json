@@ -10,7 +10,10 @@
       "origin": "native",
       "partOfSpeech": "pronoun",
       "lessons": [
-        1
+        1,
+        3,
+        5,
+        7
       ]
     },
     {
@@ -45,7 +48,8 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        1
+        1,
+        4
       ],
       "note": "苹果义为 沙果；同音的 사과（謝過）是道歉。"
     },
@@ -57,7 +61,8 @@
       "origin": "native",
       "partOfSpeech": "noun",
       "lessons": [
-        1
+        1,
+        8
       ]
     },
     {
@@ -79,7 +84,11 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        1
+        1,
+        3,
+        4,
+        8,
+        9
       ]
     },
     {
@@ -91,7 +100,9 @@
       "partOfSpeech": "noun",
       "lessons": [
         1,
-        2
+        2,
+        3,
+        5
       ],
       "note": "英语 coffee"
     },
@@ -104,7 +115,9 @@
       "partOfSpeech": "noun",
       "lessons": [
         1,
-        2
+        2,
+        3,
+        9
       ],
       "note": "汉字词，親舊；不是固有词。"
     },
@@ -117,7 +130,10 @@
       "partOfSpeech": "noun",
       "lessons": [
         1,
-        2
+        2,
+        3,
+        4,
+        9
       ]
     },
     {
@@ -128,7 +144,8 @@
       "origin": "native",
       "partOfSpeech": "noun",
       "lessons": [
-        1
+        1,
+        9
       ]
     },
     {
@@ -151,7 +168,8 @@
       "partOfSpeech": "noun",
       "lessons": [
         1,
-        2
+        2,
+        9
       ]
     },
     {
@@ -195,7 +213,8 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        1
+        1,
+        10
       ]
     },
     {
@@ -207,7 +226,10 @@
       "partOfSpeech": "noun",
       "lessons": [
         1,
-        2
+        2,
+        4,
+        9,
+        10
       ]
     },
     {
@@ -241,7 +263,9 @@
       "partOfSpeech": "adverb",
       "lessons": [
         1,
-        2
+        2,
+        3,
+        4
       ]
     },
     {
@@ -252,7 +276,8 @@
       "origin": "mixed",
       "partOfSpeech": "noun",
       "lessons": [
-        1
+        1,
+        7
       ]
     },
     {
@@ -263,7 +288,9 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        1
+        1,
+        7,
+        9
       ]
     },
     {
@@ -319,7 +346,10 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        4,
+        7,
+        8
       ],
       "stem": "가",
       "conjugations": {
@@ -335,7 +365,11 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        4,
+        7,
+        8,
+        9
       ],
       "stem": "오",
       "conjugations": {
@@ -351,7 +385,11 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        4,
+        7,
+        8,
+        10
       ],
       "stem": "먹",
       "conjugations": {
@@ -367,7 +405,9 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        4,
+        5
       ],
       "stem": "마시",
       "conjugations": {
@@ -383,7 +423,10 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        4,
+        9,
+        10
       ],
       "stem": "보",
       "conjugations": {
@@ -399,7 +442,14 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10
       ],
       "stem": "읽",
       "conjugations": {
@@ -415,7 +465,11 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        5,
+        6,
+        9,
+        10
       ],
       "stem": "쓰",
       "conjugations": {
@@ -431,7 +485,10 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        4,
+        6,
+        9
       ],
       "stem": "듣",
       "conjugations": {
@@ -447,7 +504,8 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        7
       ],
       "stem": "자",
       "conjugations": {
@@ -463,7 +521,9 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        8,
+        10
       ],
       "stem": "사",
       "conjugations": {
@@ -494,7 +554,10 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        4,
+        5,
+        7
       ],
       "stem": "공부하",
       "conjugations": {
@@ -541,7 +604,9 @@
       "partOfSpeech": "verb",
       "lessons": [
         1,
-        2
+        2,
+        6,
+        9
       ],
       "stem": "알",
       "conjugations": {
@@ -557,7 +622,8 @@
       "partOfSpeech": "adjective",
       "lessons": [
         1,
-        2
+        2,
+        6
       ],
       "stem": "좋",
       "conjugations": {
@@ -589,7 +655,8 @@
       "partOfSpeech": "adjective",
       "lessons": [
         1,
-        2
+        2,
+        9
       ],
       "stem": "크",
       "conjugations": {
@@ -605,7 +672,8 @@
       "partOfSpeech": "adjective",
       "lessons": [
         1,
-        2
+        2,
+        9
       ],
       "stem": "작",
       "conjugations": {
@@ -653,7 +721,8 @@
       "partOfSpeech": "adjective",
       "lessons": [
         1,
-        2
+        2,
+        6
       ],
       "stem": "예쁘",
       "conjugations": {
@@ -701,7 +770,11 @@
       "partOfSpeech": "adjective",
       "lessons": [
         1,
-        2
+        2,
+        6,
+        8,
+        9,
+        10
       ],
       "stem": "춥",
       "conjugations": {
@@ -717,7 +790,8 @@
       "partOfSpeech": "adjective",
       "lessons": [
         1,
-        2
+        2,
+        6
       ],
       "stem": "덥",
       "conjugations": {
@@ -747,7 +821,8 @@
       "origin": "native",
       "partOfSpeech": "adjective",
       "lessons": [
-        1
+        1,
+        9
       ],
       "stem": "재미있",
       "conjugations": {
@@ -763,7 +838,9 @@
       "partOfSpeech": "adjective",
       "lessons": [
         1,
-        2
+        2,
+        5,
+        6
       ],
       "stem": "어렵",
       "conjugations": {
@@ -779,7 +856,8 @@
       "partOfSpeech": "adjective",
       "lessons": [
         1,
-        2
+        2,
+        6
       ],
       "stem": "쉽",
       "conjugations": {
@@ -794,7 +872,9 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        4,
+        9
       ],
       "stem": "앉",
       "conjugations": {
@@ -809,7 +889,12 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        4,
+        6,
+        7,
+        8,
+        9
       ],
       "stem": "살",
       "conjugations": {
@@ -824,7 +909,8 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        6
       ],
       "stem": "받",
       "conjugations": {
@@ -869,7 +955,9 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        4,
+        6
       ],
       "stem": "입",
       "conjugations": {
@@ -884,7 +972,8 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        6
       ],
       "stem": "웃",
       "conjugations": {
@@ -914,7 +1003,8 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        6
       ],
       "stem": "믿",
       "conjugations": {
@@ -944,7 +1034,8 @@
       "origin": "native",
       "partOfSpeech": "adjective",
       "lessons": [
-        2
+        2,
+        9
       ],
       "stem": "길",
       "conjugations": {
@@ -959,7 +1050,12 @@
       "origin": "native",
       "partOfSpeech": "adjective",
       "lessons": [
-        2
+        2,
+        4,
+        5,
+        7,
+        8,
+        10
       ],
       "stem": "있",
       "conjugations": {
@@ -975,7 +1071,10 @@
       "origin": "native",
       "partOfSpeech": "adjective",
       "lessons": [
-        2
+        2,
+        5,
+        9,
+        10
       ],
       "stem": "없",
       "conjugations": {
@@ -990,7 +1089,8 @@
       "origin": "mixed",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        4
       ],
       "stem": "운동하",
       "conjugations": {
@@ -1125,7 +1225,8 @@
       "origin": "mixed",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        10
       ],
       "stem": "요리하",
       "conjugations": {
@@ -1215,7 +1316,8 @@
       "origin": "mixed",
       "partOfSpeech": "adjective",
       "lessons": [
-        2
+        2,
+        5
       ],
       "stem": "필요하",
       "conjugations": {
@@ -1320,7 +1422,8 @@
       "origin": "native",
       "partOfSpeech": "adjective",
       "lessons": [
-        2
+        2,
+        8
       ],
       "stem": "조용하",
       "conjugations": {
@@ -1395,7 +1498,8 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        9
       ],
       "stem": "만나",
       "conjugations": {
@@ -1515,7 +1619,9 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        3,
+        7
       ],
       "stem": "주",
       "conjugations": {
@@ -1530,7 +1636,8 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        3
       ],
       "stem": "배우",
       "conjugations": {
@@ -1635,7 +1742,9 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        8,
+        10
       ],
       "stem": "빌리",
       "conjugations": {
@@ -1725,7 +1834,8 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        3
       ],
       "stem": "보내",
       "conjugations": {
@@ -1740,7 +1850,8 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        10
       ],
       "stem": "내",
       "conjugations": {
@@ -1800,7 +1911,8 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        10
       ],
       "stem": "되",
       "conjugations": {
@@ -1845,7 +1957,10 @@
       "origin": "native",
       "partOfSpeech": "adjective",
       "lessons": [
-        2
+        2,
+        5,
+        6,
+        8
       ],
       "stem": "바쁘",
       "conjugations": {
@@ -1890,7 +2005,8 @@
       "origin": "native",
       "partOfSpeech": "adjective",
       "lessons": [
-        2
+        2,
+        6
       ],
       "stem": "기쁘",
       "conjugations": {
@@ -1965,7 +2081,9 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        6,
+        8
       ],
       "stem": "걷",
       "conjugations": {
@@ -1980,7 +2098,8 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        6
       ],
       "stem": "모르",
       "conjugations": {
@@ -1995,7 +2114,8 @@
       "origin": "native",
       "partOfSpeech": "verb",
       "lessons": [
-        2
+        2,
+        6
       ],
       "stem": "짓",
       "conjugations": {
@@ -2010,7 +2130,8 @@
       "origin": "native",
       "partOfSpeech": "adjective",
       "lessons": [
-        2
+        2,
+        6
       ],
       "stem": "다르",
       "conjugations": {
@@ -2025,7 +2146,9 @@
       "origin": "native",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        3,
+        7
       ]
     },
     {
@@ -2047,7 +2170,11 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        5,
+        7,
+        9,
+        10
       ]
     },
     {
@@ -2058,7 +2185,9 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        3,
+        9
       ]
     },
     {
@@ -2080,7 +2209,8 @@
       "origin": "native",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        4
       ]
     },
     {
@@ -2124,7 +2254,10 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        3,
+        9,
+        10
       ]
     },
     {
@@ -2135,7 +2268,8 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        8
       ]
     },
     {
@@ -2168,7 +2302,8 @@
       "origin": "native",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        10
       ]
     },
     {
@@ -2179,7 +2314,8 @@
       "origin": "sino-korean",
       "partOfSpeech": "adverb",
       "lessons": [
-        2
+        2,
+        9
       ]
     },
     {
@@ -2190,7 +2326,8 @@
       "origin": "sino-korean",
       "partOfSpeech": "adverb",
       "lessons": [
-        2
+        2,
+        4
       ]
     },
     {
@@ -2201,7 +2338,10 @@
       "origin": "sino-korean",
       "partOfSpeech": "adverb",
       "lessons": [
-        2
+        2,
+        3,
+        4,
+        10
       ]
     },
     {
@@ -2289,7 +2429,8 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        3
       ]
     },
     {
@@ -2388,7 +2529,8 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        4
       ]
     },
     {
@@ -2399,7 +2541,8 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        4
       ]
     },
     {
@@ -2410,7 +2553,8 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        4
       ]
     },
     {
@@ -2421,7 +2565,8 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        6
       ]
     },
     {
@@ -2443,7 +2588,8 @@
       "origin": "sino-korean",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        6
       ]
     },
     {
@@ -2498,7 +2644,8 @@
       "origin": "mixed",
       "partOfSpeech": "noun",
       "lessons": [
-        2
+        2,
+        7
       ],
       "note": "體 对应 체，해요 是韩语语尾形式。"
     },
@@ -2510,7 +2657,8 @@
       "origin": "native",
       "partOfSpeech": "copula",
       "lessons": [
-        1
+        1,
+        5
       ]
     },
     {
@@ -2521,7 +2669,9 @@
       "origin": "native",
       "partOfSpeech": "expression",
       "lessons": [
-        2
+        2,
+        5,
+        10
       ]
     },
     {
@@ -2532,8 +2682,1435 @@
       "origin": "native",
       "partOfSpeech": "expression",
       "lessons": [
-        1
+        1,
+        5
       ]
+    },
+    {
+      "id": "V0187",
+      "word": "학교",
+      "meaning": "学校",
+      "hanja": "學校",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        3,
+        4,
+        8
+      ]
+    },
+    {
+      "id": "V0188",
+      "word": "도서관",
+      "meaning": "图书馆",
+      "hanja": "圖書館",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        3,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "V0189",
+      "word": "부산",
+      "meaning": "釜山",
+      "hanja": "釜山",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0190",
+      "word": "편지",
+      "meaning": "信件",
+      "hanja": "便紙",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0191",
+      "word": "역사",
+      "meaning": "历史",
+      "hanja": "歷史",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0192",
+      "word": "출발하다",
+      "meaning": "出发",
+      "hanja": "出發",
+      "origin": "mixed",
+      "partOfSpeech": "verb",
+      "lessons": [
+        3,
+        4
+      ],
+      "note": "汉字词根 出發 与 하다 组成。",
+      "stem": "출발하",
+      "conjugations": {
+        "present": "출발해요"
+      }
+    },
+    {
+      "id": "V0193",
+      "word": "월요일",
+      "meaning": "星期一",
+      "hanja": "月曜日",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0194",
+      "word": "금요일",
+      "meaning": "星期五",
+      "hanja": "金曜日",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0195",
+      "word": "숙제",
+      "meaning": "作业",
+      "hanja": "宿題",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "V0196",
+      "word": "시",
+      "meaning": "点钟（钟点单位）",
+      "hanja": "時",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        3,
+        5
+      ],
+      "note": "用在固有数词后。例如 세 시。"
+    },
+    {
+      "id": "V0197",
+      "word": "에서",
+      "meaning": "在；从（动作地点或空间起点）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "particle",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0198",
+      "word": "에게",
+      "meaning": "给、向；从（人或动物相关）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "particle",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0199",
+      "word": "한테",
+      "meaning": "给、向；从（常见口语）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "particle",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0200",
+      "word": "부터",
+      "meaning": "从……开始",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "particle",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0201",
+      "word": "까지",
+      "meaning": "到……为止",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "particle",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0202",
+      "word": "동생",
+      "meaning": "弟弟、妹妹",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        3
+      ],
+      "note": "也用于称呼年纪较小的熟人。"
+    },
+    {
+      "id": "V0203",
+      "word": "에",
+      "meaning": "到、在、于（地点或时间）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "particle",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0204",
+      "word": "도",
+      "meaning": "也、还",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "particle",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0205",
+      "word": "만",
+      "meaning": "只、仅",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "particle",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0206",
+      "word": "의",
+      "meaning": "的（领属或关系）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "particle",
+      "lessons": [
+        3
+      ]
+    },
+    {
+      "id": "V0207",
+      "word": "어제",
+      "meaning": "昨天",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adverb",
+      "lessons": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "V0208",
+      "word": "그때",
+      "meaning": "那时",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "id": "V0209",
+      "word": "비",
+      "meaning": "雨",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        4,
+        8,
+        10
+      ]
+    },
+    {
+      "id": "V0210",
+      "word": "의자",
+      "meaning": "椅子",
+      "hanja": "椅子",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "id": "V0211",
+      "word": "문",
+      "meaning": "门",
+      "hanja": "門",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "id": "V0212",
+      "word": "열다",
+      "meaning": "打开（某物）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        4
+      ],
+      "note": "通常用 을/를 标出打开的对象。",
+      "stem": "열",
+      "conjugations": {
+        "present": "열어요"
+      }
+    },
+    {
+      "id": "V0213",
+      "word": "열리다",
+      "meaning": "打开；被打开",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        4
+      ],
+      "note": "用于门等自身状态发生变化。",
+      "stem": "열리",
+      "conjugations": {
+        "present": "열려요"
+      }
+    },
+    {
+      "id": "V0214",
+      "word": "예약하다",
+      "meaning": "预约",
+      "hanja": "豫約",
+      "origin": "mixed",
+      "partOfSpeech": "verb",
+      "lessons": [
+        4
+      ],
+      "stem": "예약하",
+      "conjugations": {
+        "present": "예약해요"
+      }
+    },
+    {
+      "id": "V0215",
+      "word": "짐",
+      "meaning": "行李",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "id": "V0216",
+      "word": "싸다",
+      "meaning": "包；收拾（行李）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        4
+      ],
+      "note": "짐을 싸다 指收拾行李。同形形容词 싸다 意为便宜。",
+      "stem": "싸",
+      "conjugations": {
+        "present": "싸요"
+      }
+    },
+    {
+      "id": "V0217",
+      "word": "진행",
+      "meaning": "进行",
+      "hanja": "進行",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "id": "V0218",
+      "word": "상태",
+      "meaning": "状态",
+      "hanja": "狀態",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        4
+      ]
+    },
+    {
+      "id": "V0219",
+      "word": "안",
+      "meaning": "不（短否定）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adverb",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "id": "V0220",
+      "word": "못",
+      "meaning": "不能、没法（短否定）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adverb",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "id": "V0221",
+      "word": "않다",
+      "meaning": "不（用于 -지 않다）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        5
+      ],
+      "stem": "않",
+      "conjugations": {
+        "present": "않아요"
+      }
+    },
+    {
+      "id": "V0222",
+      "word": "못하다",
+      "meaning": "做得不好、不擅长",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        5
+      ],
+      "note": "在技能义时通常是一个词。作暂时限制的副词 못 要与后面的动作分开。",
+      "stem": "못하",
+      "conjugations": {
+        "present": "못해요"
+      }
+    },
+    {
+      "id": "V0223",
+      "word": "아니다",
+      "meaning": "不是",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        5,
+        9
+      ],
+      "stem": "아니",
+      "conjugations": {
+        "present": "아니에요"
+      }
+    },
+    {
+      "id": "V0224",
+      "word": "수영",
+      "meaning": "游泳",
+      "hanja": "水泳",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "id": "V0225",
+      "word": "교실",
+      "meaning": "教室",
+      "hanja": "敎室",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "V0226",
+      "word": "어디",
+      "meaning": "哪里",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "pronoun",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "id": "V0227",
+      "word": "언제",
+      "meaning": "何时",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "pronoun",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "id": "V0228",
+      "word": "왜",
+      "meaning": "为什么",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adverb",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "id": "V0229",
+      "word": "몇",
+      "meaning": "几个、多少",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "other",
+      "lessons": [
+        5
+      ],
+      "note": "数量冠形词，置于名词或量词前。例：몇 시。"
+    },
+    {
+      "id": "V0230",
+      "word": "아니요",
+      "meaning": "不、不是（礼貌回应）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "expression",
+      "lessons": [
+        5
+      ]
+    },
+    {
+      "id": "V0231",
+      "word": "찍다",
+      "meaning": "拍（照片）；盖（章）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        5,
+        9,
+        10
+      ],
+      "stem": "찍",
+      "conjugations": {
+        "present": "찍어요"
+      }
+    },
+    {
+      "id": "V0232",
+      "word": "누구",
+      "meaning": "谁",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "pronoun",
+      "lessons": [
+        5
+      ],
+      "note": "接主语助词 가 时用 누가。"
+    },
+    {
+      "id": "V0233",
+      "word": "무엇",
+      "meaning": "什么",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "pronoun",
+      "lessons": [
+        5
+      ],
+      "note": "口语常见 뭐；무엇을 常缩成 뭘。"
+    },
+    {
+      "id": "V0234",
+      "word": "어떻게",
+      "meaning": "怎么、怎样",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adverb",
+      "lessons": [
+        5
+      ],
+      "note": "用于询问方式。"
+    },
+    {
+      "id": "V0235",
+      "word": "돕다",
+      "meaning": "帮助",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        6
+      ],
+      "note": "ㅂ 不规则的 와 类例外。",
+      "stem": "돕",
+      "conjugations": {
+        "present": "도와요"
+      }
+    },
+    {
+      "id": "V0236",
+      "word": "곱다",
+      "meaning": "美丽、细腻",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        6
+      ],
+      "note": "ㅂ 不规则的 와 类例外。",
+      "stem": "곱",
+      "conjugations": {
+        "present": "고와요"
+      }
+    },
+    {
+      "id": "V0237",
+      "word": "낫다",
+      "meaning": "痊愈、变好（病愈义）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        6
+      ],
+      "note": "还有形容词同形词，表示更好。这里学动词。",
+      "stem": "낫",
+      "conjugations": {
+        "present": "나아요"
+      }
+    },
+    {
+      "id": "V0238",
+      "word": "벗다",
+      "meaning": "脱下",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        6
+      ],
+      "note": "规则 ㅅ。",
+      "stem": "벗",
+      "conjugations": {
+        "present": "벗어요"
+      }
+    },
+    {
+      "id": "V0239",
+      "word": "고르다",
+      "meaning": "挑选",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        6
+      ],
+      "note": "르 不规则。",
+      "stem": "고르",
+      "conjugations": {
+        "present": "골라요"
+      }
+    },
+    {
+      "id": "V0240",
+      "word": "빠르다",
+      "meaning": "快",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        6
+      ],
+      "note": "르 不规则。",
+      "stem": "빠르",
+      "conjugations": {
+        "present": "빨라요"
+      }
+    },
+    {
+      "id": "V0241",
+      "word": "부르다",
+      "meaning": "呼唤、唱",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        6
+      ],
+      "note": "르 不规则。",
+      "stem": "부르",
+      "conjugations": {
+        "present": "불러요"
+      }
+    },
+    {
+      "id": "V0242",
+      "word": "따르다",
+      "meaning": "跟随、遵循",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        6
+      ],
+      "note": "普通 ㅡ 脱落。与 르 不规则对比。",
+      "stem": "따르",
+      "conjugations": {
+        "present": "따라요"
+      }
+    },
+    {
+      "id": "V0243",
+      "word": "하얗다",
+      "meaning": "白",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        6
+      ],
+      "note": "ㅎ 不规则。",
+      "stem": "하얗",
+      "conjugations": {
+        "present": "하얘요"
+      }
+    },
+    {
+      "id": "V0244",
+      "word": "빨갛다",
+      "meaning": "红",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        6
+      ],
+      "note": "ㅎ 不规则。",
+      "stem": "빨갛",
+      "conjugations": {
+        "present": "빨개요"
+      }
+    },
+    {
+      "id": "V0245",
+      "word": "파랗다",
+      "meaning": "蓝",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        6
+      ],
+      "note": "ㅎ 不规则。",
+      "stem": "파랗",
+      "conjugations": {
+        "present": "파래요"
+      }
+    },
+    {
+      "id": "V0246",
+      "word": "그렇다",
+      "meaning": "那样",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        6
+      ],
+      "note": "ㅎ 不规则。",
+      "stem": "그렇",
+      "conjugations": {
+        "present": "그래요"
+      }
+    },
+    {
+      "id": "V0247",
+      "word": "하늘",
+      "meaning": "天空",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "V0248",
+      "word": "할머니",
+      "meaning": "奶奶、外婆",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "V0249",
+      "word": "반말",
+      "meaning": "日常的非敬语说法",
+      "hanja": "半",
+      "origin": "mixed",
+      "partOfSpeech": "noun",
+      "lessons": [
+        7
+      ],
+      "note": "半 + 固有词 말。"
+    },
+    {
+      "id": "V0250",
+      "word": "하십시오체",
+      "meaning": "正式礼貌体",
+      "hanja": "體",
+      "origin": "mixed",
+      "partOfSpeech": "noun",
+      "lessons": [
+        7
+      ],
+      "note": "하십시오 + 體。"
+    },
+    {
+      "id": "V0251",
+      "word": "존댓말",
+      "meaning": "敬语、尊敬用语",
+      "hanja": "尊待",
+      "origin": "mixed",
+      "partOfSpeech": "noun",
+      "lessons": [
+        7
+      ],
+      "note": "尊待 与固有词 말 组成。"
+    },
+    {
+      "id": "V0252",
+      "word": "께서",
+      "meaning": "尊敬主语的助词",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "particle",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "id": "V0253",
+      "word": "께",
+      "meaning": "敬语中标记对象的助词",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "particle",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "id": "V0254",
+      "word": "주무시다",
+      "meaning": "睡觉（敬语）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        7
+      ],
+      "stem": "주무시",
+      "conjugations": {
+        "present": "주무세요"
+      }
+    },
+    {
+      "id": "V0255",
+      "word": "계시다",
+      "meaning": "在某处（敬语）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        7
+      ],
+      "stem": "계시",
+      "conjugations": {
+        "present": "계세요"
+      }
+    },
+    {
+      "id": "V0256",
+      "word": "들다",
+      "meaning": "吃、喝（敬语义）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        7
+      ],
+      "note": "与「举起」义区分。常见敬语词形 드시다。"
+    },
+    {
+      "id": "V0257",
+      "word": "드리다",
+      "meaning": "给、奉上（向对方表示敬意）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        7
+      ],
+      "stem": "드리",
+      "conjugations": {
+        "present": "드려요"
+      }
+    },
+    {
+      "id": "V0258",
+      "word": "말씀",
+      "meaning": "说的话（敬语或自谦用语）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "id": "V0259",
+      "word": "말씀드리다",
+      "meaning": "向受尊敬的人说、汇报",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        7,
+        10
+      ],
+      "stem": "말씀드리",
+      "conjugations": {
+        "present": "말씀드려요"
+      }
+    },
+    {
+      "id": "V0260",
+      "word": "교수님",
+      "meaning": "教授（带敬称）",
+      "hanja": "敎授",
+      "origin": "mixed",
+      "partOfSpeech": "noun",
+      "lessons": [
+        7
+      ],
+      "note": "敎授 + 固有敬称 님。"
+    },
+    {
+      "id": "V0261",
+      "word": "먼저",
+      "meaning": "先",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adverb",
+      "lessons": [
+        7
+      ]
+    },
+    {
+      "id": "V0262",
+      "word": "방",
+      "meaning": "房间",
+      "hanja": "房",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "V0263",
+      "word": "넓다",
+      "meaning": "宽、宽敞",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        8
+      ],
+      "stem": "넓",
+      "conjugations": {
+        "present": "넓어요"
+      }
+    },
+    {
+      "id": "V0264",
+      "word": "아침",
+      "meaning": "早晨、早饭",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "id": "V0265",
+      "word": "늦다",
+      "meaning": "迟、晚",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        8
+      ],
+      "stem": "늦",
+      "conjugations": {
+        "present": "늦어요"
+      }
+    },
+    {
+      "id": "V0266",
+      "word": "미안하다",
+      "meaning": "抱歉",
+      "hanja": "未安",
+      "origin": "mixed",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        8
+      ],
+      "stem": "미안하",
+      "conjugations": {
+        "present": "미안해요"
+      }
+    },
+    {
+      "id": "V0267",
+      "word": "고프다",
+      "meaning": "饿（常见于 배가 고프다）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        8
+      ],
+      "stem": "고프",
+      "conjugations": {
+        "present": "고파요"
+      }
+    },
+    {
+      "id": "V0268",
+      "word": "맑다",
+      "meaning": "清澈、晴朗",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        8
+      ],
+      "stem": "맑",
+      "conjugations": {
+        "present": "맑아요"
+      }
+    },
+    {
+      "id": "V0269",
+      "word": "한가하다",
+      "meaning": "清闲",
+      "hanja": "閑暇",
+      "origin": "mixed",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        8
+      ],
+      "stem": "한가하",
+      "conjugations": {
+        "present": "한가해요"
+      }
+    },
+    {
+      "id": "V0270",
+      "word": "미끄럽다",
+      "meaning": "滑",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adjective",
+      "lessons": [
+        8
+      ],
+      "note": "ㅂ 不规则。",
+      "stem": "미끄럽",
+      "conjugations": {
+        "present": "미끄러워요"
+      }
+    },
+    {
+      "id": "V0271",
+      "word": "천천히",
+      "meaning": "慢慢地",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "adverb",
+      "lessons": [
+        8,
+        10
+      ]
+    },
+    {
+      "id": "V0272",
+      "word": "택시",
+      "meaning": "出租车",
+      "hanja": null,
+      "origin": "loanword",
+      "partOfSpeech": "noun",
+      "lessons": [
+        8
+      ],
+      "note": "来自英语 taxi。"
+    },
+    {
+      "id": "V0273",
+      "word": "주말",
+      "meaning": "周末",
+      "hanja": "週末",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "id": "V0274",
+      "word": "시장",
+      "meaning": "市场",
+      "hanja": "市場",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        8
+      ],
+      "note": "与 市長（市长）同音。"
+    },
+    {
+      "id": "V0275",
+      "word": "과일",
+      "meaning": "水果",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        8
+      ]
+    },
+    {
+      "id": "V0276",
+      "word": "길",
+      "meaning": "路、道路",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        8,
+        9
+      ]
+    },
+    {
+      "id": "V0277",
+      "word": "만들다",
+      "meaning": "制作、制造",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        9,
+        10
+      ],
+      "stem": "만들",
+      "conjugations": {
+        "present": "만들어요"
+      }
+    },
+    {
+      "id": "V0278",
+      "word": "이야기",
+      "meaning": "故事、谈话",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "id": "V0279",
+      "word": "언어",
+      "meaning": "语言",
+      "hanja": "言語",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "id": "V0280",
+      "word": "버스",
+      "meaning": "公共汽车",
+      "hanja": null,
+      "origin": "loanword",
+      "partOfSpeech": "noun",
+      "lessons": [
+        9
+      ],
+      "note": "来自英语 bus。"
+    },
+    {
+      "id": "V0281",
+      "word": "것",
+      "meaning": "东西、事情（依存名词）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        9,
+        10
+      ],
+      "note": "在修饰语后空一格，如 읽는 것。口语常用 거。"
+    },
+    {
+      "id": "V0282",
+      "word": "관형어",
+      "meaning": "定语",
+      "hanja": "冠形語",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "id": "V0283",
+      "word": "명사화",
+      "meaning": "名词化",
+      "hanja": "名詞化",
+      "origin": "sino-korean",
+      "partOfSpeech": "noun",
+      "lessons": [
+        9
+      ]
+    },
+    {
+      "id": "V0284",
+      "word": "한글",
+      "meaning": "韩文（韩文字母系统）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "id": "V0285",
+      "word": "수",
+      "meaning": "办法或可能性（本课作依存名词）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        10
+      ],
+      "note": "常见于 -(으)ㄹ 수 있다/없다。注意空格。"
+    },
+    {
+      "id": "V0286",
+      "word": "수 있다",
+      "meaning": "能够；有可能（接 -(으)ㄹ）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "expression",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "id": "V0287",
+      "word": "-고 싶다",
+      "meaning": "想做某事",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "expression",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "id": "V0288",
+      "word": "-아/어야 하다",
+      "meaning": "必须做某事",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "expression",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "id": "V0289",
+      "word": "-아/어도 되다",
+      "meaning": "允许做某事",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "expression",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "id": "V0290",
+      "word": "-아/어 주세요",
+      "meaning": "请做某事",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "expression",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "id": "V0291",
+      "word": "것 같다",
+      "meaning": "好像、似乎",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "expression",
+      "lessons": [
+        10
+      ],
+      "note": "前面用合适的名词定语形式。"
+    },
+    {
+      "id": "V0292",
+      "word": "-아/어 보다",
+      "meaning": "试着做某事",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "expression",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "id": "V0293",
+      "word": "등록하다",
+      "meaning": "登记",
+      "hanja": "登錄",
+      "origin": "mixed",
+      "partOfSpeech": "verb",
+      "lessons": [
+        10
+      ],
+      "stem": "등록하",
+      "conjugations": {
+        "present": "등록해요"
+      }
+    },
+    {
+      "id": "V0294",
+      "word": "담배",
+      "meaning": "烟、烟草",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "noun",
+      "lessons": [
+        10
+      ]
+    },
+    {
+      "id": "V0295",
+      "word": "피우다",
+      "meaning": "使冒出；吸（烟）",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        10
+      ],
+      "stem": "피우",
+      "conjugations": {
+        "present": "피워요"
+      }
+    },
+    {
+      "id": "V0296",
+      "word": "말하다",
+      "meaning": "说话",
+      "hanja": null,
+      "origin": "native",
+      "partOfSpeech": "verb",
+      "lessons": [
+        10
+      ],
+      "stem": "말하",
+      "conjugations": {
+        "present": "말해요"
+      }
+    },
+    {
+      "id": "V0297",
+      "word": "감사하다",
+      "meaning": "感谢",
+      "hanja": "感謝",
+      "origin": "mixed",
+      "partOfSpeech": "verb",
+      "lessons": [
+        10
+      ],
+      "stem": "감사하",
+      "conjugations": {
+        "present": "감사해요"
+      }
     }
   ]
 }

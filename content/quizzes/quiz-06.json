@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "L06",
+  "questions": [
+    {
+      "id": "L06-Q01",
+      "type": "single-choice",
+      "question": "춥다 的常用礼貌形是哪项？",
+      "options": [
+        "춥어요",
+        "추워요",
+        "추아요"
+      ],
+      "correctIndex": 1,
+      "explanation": "춥 的 ㅂ 在元音前变为 우。추우 + 어요 → 추워요。",
+      "tags": [
+        "ㅂ 不规则"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q02",
+      "type": "single-choice",
+      "question": "돕다（帮助）的常用礼貌形是哪项？",
+      "options": [
+        "도워요",
+        "돕아요",
+        "도와요"
+      ],
+      "correctIndex": 2,
+      "explanation": "돕다 在 -아/-어 前出现例外的 오，도오 + 아요 缩合为 도와요。",
+      "tags": [
+        "ㅂ 不规则"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q03",
+      "type": "single-choice",
+      "question": "입다（穿）的常用礼貌形是哪项？",
+      "options": [
+        "입어요",
+        "이워요",
+        "입아요"
+      ],
+      "correctIndex": 0,
+      "explanation": "입다 是规则词，保留 ㅂ。末元音 ㅣ 选择 어요。",
+      "tags": [
+        "规则 ㅂ"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q04",
+      "type": "single-choice",
+      "question": "填空：음악을 _____.（听音乐，使用 듣다 的礼貌形）",
+      "options": [
+        "듣어요",
+        "들어요",
+        "들아요"
+      ],
+      "correctIndex": 1,
+      "explanation": "듣 的 ㄷ 在元音 어 前变 ㄹ，들 + 어요 → 들어요。",
+      "tags": [
+        "ㄷ 不规则"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q05",
+      "type": "single-choice",
+      "question": "받다（接收）接 -아요，结果是哪项？",
+      "options": [
+        "발아요",
+        "받어요",
+        "받아요"
+      ],
+      "correctIndex": 2,
+      "explanation": "받다 是规则 ㄷ，保留 ㄷ。ㅏ 决定选 아요。",
+      "tags": [
+        "规则 ㄷ"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q06",
+      "type": "single-choice",
+      "question": "用 짓다 的礼貌形表达「盖房子」。",
+      "options": [
+        "집을 지어요.",
+        "집을 짓어요.",
+        "집을 지요."
+      ],
+      "correctIndex": 0,
+      "explanation": "짓 的 ㅅ 脱落，지 后仍要加 어요。지요 不是这里的目标形式。",
+      "tags": [
+        "ㅅ 不规则"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q07",
+      "type": "single-choice",
+      "question": "웃다（笑）的常用礼貌形是哪项？",
+      "options": [
+        "우어요",
+        "웃어요",
+        "웃아요"
+      ],
+      "correctIndex": 1,
+      "explanation": "웃다 保留 ㅅ，词干末元音 ㅜ 选 어요。",
+      "tags": [
+        "规则 ㅅ"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q08",
+      "type": "single-choice",
+      "question": "用 다르다 表达「不同」，选礼貌形。",
+      "options": [
+        "다라요",
+        "다러요",
+        "달라요"
+      ],
+      "correctIndex": 2,
+      "explanation": "前一音节 다 加 ㄹ 成 달，다 的元音 ㅏ 决定 르 变 라。",
+      "tags": [
+        "르 不规则"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q09",
+      "type": "single-choice",
+      "question": "使用 따르다（跟随）的礼貌形，不使用同尾不规则词的类推。",
+      "options": [
+        "따라요",
+        "딸라요",
+        "따러요"
+      ],
+      "correctIndex": 0,
+      "explanation": "这一词没有给前一音节加 ㄹ。按普通 ㅡ 脱落，따 含 ㅏ，用 아。",
+      "tags": [
+        "普通 ㅡ"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q10",
+      "type": "single-choice",
+      "question": "하얗다（白）的常见礼貌形是什么？",
+      "options": [
+        "하얗아요",
+        "하얘요",
+        "하얘어요"
+      ],
+      "correctIndex": 1,
+      "explanation": "ㅎ 脱落并伴随元音变化，标准常见形是 하얘요。",
+      "tags": [
+        "ㅎ 不规则"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q11",
+      "type": "single-choice",
+      "question": "좋다（好）的常用礼貌形是什么？",
+      "options": [
+        "조아요",
+        "좨요",
+        "좋아요"
+      ],
+      "correctIndex": 2,
+      "explanation": "좋다 保留 ㅎ。词干末元音 ㅗ 选择 아요。",
+      "tags": [
+        "规则 ㅎ"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q12",
+      "type": "single-choice",
+      "question": "쓰다（写）的常用礼貌形是什么？",
+      "options": [
+        "써요",
+        "싸요",
+        "쓰어요"
+      ],
+      "correctIndex": 0,
+      "explanation": "单音节 ㅡ 词干脱去 ㅡ，采用 어，得到 써요。",
+      "tags": [
+        "ㅡ 脱落"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q13",
+      "type": "single-choice",
+      "question": "用 살다 + -ㅂ니다/습니다 表达「居住」。",
+      "options": [
+        "살습니다",
+        "삽니다",
+        "살ㅂ니다"
+      ],
+      "correctIndex": 1,
+      "explanation": "살 的 ㄹ 遇正式词尾的 ㅂ 脱落。사 + ㅂ니다 → 삽니다。",
+      "tags": [
+        "ㄹ 变化"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q14",
+      "type": "single-choice",
+      "question": "选择 살다 的 -아/어요 礼貌形。",
+      "options": [
+        "사요",
+        "살어요",
+        "살아요"
+      ],
+      "correctIndex": 2,
+      "explanation": "-아요 开头是元音，살 保留 ㄹ。ㅏ 决定用 아요。",
+      "tags": [
+        "ㄹ 保留"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L06-Q15",
+      "type": "single-choice",
+      "question": "给 듣다 接连接词尾 -고，选正确形式。",
+      "options": [
+        "듣고",
+        "들고",
+        "듣이고"
+      ],
+      "correctIndex": 0,
+      "explanation": "-고 开头是辅音 ㄱ。듣다 在这里保留 ㄷ。들고 通常来自 들다。",
+      "tags": [
+        "词尾条件"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

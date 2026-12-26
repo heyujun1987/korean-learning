@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "L07",
+  "questions": [
+    {
+      "id": "L07-Q01",
+      "type": "single-choice",
+      "question": "对初次见面的同龄人日常礼貌地说「我先走了」，选 해요체 形式。",
+      "options": [
+        "저는 먼저 가.",
+        "저는 먼저 가요.",
+        "저는 먼저 가셨습니다."
+      ],
+      "correctIndex": 1,
+      "explanation": "가요 属于 해요체。가 是亲近场合的 반말；가셨습니다 还给了自己主语敬语。",
+      "tags": [
+        "语体"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L07-Q02",
+      "type": "single-choice",
+      "question": "把 가다 改成正式礼貌陈述形。",
+      "options": [
+        "가요",
+        "가습니까",
+        "갑니다"
+      ],
+      "correctIndex": 2,
+      "explanation": "가 无收音，加 -ㅂ니다 得到 갑니다。正式疑问是 갑니까。",
+      "tags": [
+        "正式陈述"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L07-Q03",
+      "type": "single-choice",
+      "question": "选出「吃吗？」的正式疑问形。",
+      "options": [
+        "먹습니까?",
+        "먹어요?",
+        "먹습니다."
+      ],
+      "correctIndex": 0,
+      "explanation": "먹 有收音，接 -습니까 是正式疑问形。-습니다 是正式陈述。",
+      "tags": [
+        "正式疑问"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L07-Q04",
+      "type": "single-choice",
+      "question": "按本课日常礼貌形给 오다 加主语敬语。",
+      "options": [
+        "오아요",
+        "오세요",
+        "오으세요"
+      ],
+      "correctIndex": 1,
+      "explanation": "오 无收音，接 -시-。日常礼貌形式常用 오세요。",
+      "tags": [
+        "主语敬语"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L07-Q05",
+      "type": "single-choice",
+      "question": "给 읽다 加主语敬语，再用日常礼貌语体。",
+      "options": [
+        "읽세요",
+        "읽시어요",
+        "읽으세요"
+      ],
+      "correctIndex": 2,
+      "explanation": "읽 有收音，用 -으시-，得到 읽으세요。",
+      "tags": [
+        "主语敬语"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L07-Q06",
+      "type": "single-choice",
+      "question": "用 살다 的日常礼貌敬语问老师住在哪里。",
+      "options": [
+        "선생님은 어디에 사세요?",
+        "선생님은 어디에 살으세요?",
+        "선생님은 어디에 살세요?"
+      ],
+      "correctIndex": 0,
+      "explanation": "词干末 ㄹ 遇主语敬语 -시- 脱落。사세요 也可来自 사다，地点语境限定为居住。",
+      "tags": [
+        "ㄹ 变化"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L07-Q07",
+      "type": "single-choice",
+      "question": "把老师标为受尊敬的来者主语。填写 선생님___ 오셨어요。",
+      "options": [
+        "에게",
+        "께서",
+        "께"
+      ],
+      "correctIndex": 1,
+      "explanation": "께서 是受尊敬的主语标记。께 和 에게 常标接受者等对象。",
+      "tags": [
+        "助词敬语"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L07-Q08",
+      "type": "single-choice",
+      "question": "「我把书给老师」选择对象敬语助词和给的谦敬词。",
+      "options": [
+        "제가 선생님께 책을 주무세요.",
+        "제가 선생님께서 책을 줘요.",
+        "제가 선생님께 책을 드려요."
+      ],
+      "correctIndex": 2,
+      "explanation": "께 标受尊敬的接收者，드리다 是这里合适的谦敬词。주무시다 是睡觉。",
+      "tags": [
+        "接受者"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L07-Q09",
+      "type": "single-choice",
+      "question": "老师人在教室，选出含停留义敬语动词 계시다 的句子。",
+      "options": [
+        "선생님이 교실에 계세요.",
+        "선생님이 교실에 드세요.",
+        "선생님이 교실에 주무세요."
+      ],
+      "correctIndex": 0,
+      "explanation": "계시다 在这里尊敬在场的人。드세요 表用餐等，주무세요 表睡觉。",
+      "tags": [
+        "特殊敬语"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L07-Q10",
+      "type": "single-choice",
+      "question": "用本课所学的特别敬语词说「奶奶睡了」。",
+      "options": [
+        "할머니께서 자요.",
+        "할머니께서 주무셨어요.",
+        "할머니께서 드셨어요."
+      ],
+      "correctIndex": 1,
+      "explanation": "주무시다 对应 자다，过去礼貌形是 주무셨어요。드셨어요 常指吃了。",
+      "tags": [
+        "特殊敬语"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L07-Q11",
+      "type": "single-choice",
+      "question": "선생님께서 어제 오셨습니다 哪一部分是过去时？（按组合前的成分回答）",
+      "options": [
+        "-시-",
+        "-습니다",
+        "-었-"
+      ],
+      "correctIndex": 2,
+      "explanation": "오 + 시 + 었 + 습니다。-시- 是主语敬语，-었- 是过去，-습니다 是正式陈述。",
+      "tags": [
+        "过去敬语"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L07-Q12",
+      "type": "single-choice",
+      "question": "저는 먼저 가요 的 -요 表示什么？",
+      "options": [
+        "对听者用日常礼貌语体。",
+        "把主语 저 尊为长辈。",
+        "过去已经离开。"
+      ],
+      "correctIndex": 0,
+      "explanation": "요 说明对听者的礼貌等级。主语是自己，句中没有加主语敬语。",
+      "tags": [
+        "礼貌方向"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L07-Q13",
+      "type": "single-choice",
+      "question": "把 살다 用于正式礼貌的自我介绍「我住在首尔」。",
+      "options": [
+        "저는 서울에 살으십니다.",
+        "저는 서울에 삽니다.",
+        "저는 서울에 살습니다."
+      ],
+      "correctIndex": 1,
+      "explanation": "살 + -ㅂ니다 时 ㄹ 脱落，得到 삽니다。自我介绍时无需给自己加敬语。",
+      "tags": [
+        "正式 ㄹ 词干"
+      ],
+      "difficulty": 2
+    }
+  ]
+}

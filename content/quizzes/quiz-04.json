@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "lessonId": "L04",
+  "questions": [
+    {
+      "id": "L04-Q01",
+      "type": "single-choice",
+      "question": "「昨天吃了苹果」中，选择 먹다 的过去礼貌形。",
+      "options": [
+        "먹어요",
+        "먹었어요",
+        "먹았어요"
+      ],
+      "correctIndex": 1,
+      "explanation": "词干 먹 的末元音是 ㅓ，接 -었어요。먹어요 是非过去形式。",
+      "tags": [
+        "过去式"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L04-Q02",
+      "type": "single-choice",
+      "question": "按本课常见缩合形选择 보다 的过去礼貌形。",
+      "options": [
+        "봤어요",
+        "보었어요",
+        "봅어요"
+      ],
+      "correctIndex": 0,
+      "explanation": "보 + 았어요 中 ㅗ + ㅏ → ㅘ，保留过去的 ㅆ，得到 봤어요。",
+      "tags": [
+        "过去缩合"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L04-Q03",
+      "type": "single-choice",
+      "question": "填空：어제 한국어를 _____.（昨天学了韩语，使用 공부하다）",
+      "options": [
+        "공부해요",
+        "공부할 거예요",
+        "공부했어요"
+      ],
+      "correctIndex": 2,
+      "explanation": "공부하다 的过去式常用 공부했어요，由 공부하였어요 缩合。",
+      "tags": [
+        "하다 过去式"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L04-Q04",
+      "type": "single-choice",
+      "question": "「那时是学生」需要哪个过去判断形式？",
+      "options": [
+        "그때는 학생였어요.",
+        "그때는 학생이었어요.",
+        "그때는 학생이에요."
+      ],
+      "correctIndex": 1,
+      "explanation": "학생 有收音，接 이었어요。이에요 是现在的判断形式。",
+      "tags": [
+        "名词过去"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L04-Q05",
+      "type": "single-choice",
+      "question": "用本课常见缩合形表达「曾经是医生」。",
+      "options": [
+        "의사였어요.",
+        "의사이어요.",
+        "의사이에요."
+      ],
+      "correctIndex": 0,
+      "explanation": "의사 无收音，过去判断常用 의사였어요。合法未缩合的 의사이었어요 此题没有列作选项。",
+      "tags": [
+        "名词过去"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L04-Q06",
+      "type": "single-choice",
+      "question": "填入「明天打算读书」的计划形式：내일 책을 _____.",
+      "options": [
+        "읽었어요",
+        "읽고 있어요",
+        "읽을 거예요"
+      ],
+      "correctIndex": 2,
+      "explanation": "읽 带收音，接 을，再隔开写 거예요。另两项分别表示过去和进行。",
+      "tags": [
+        "计划"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L04-Q07",
+      "type": "single-choice",
+      "question": "使用 가다 的 -(으)ㄹ 거예요 形式，选择正确拼写。",
+      "options": [
+        "가을 거예요",
+        "갈 거예요",
+        "갈거예요"
+      ],
+      "correctIndex": 1,
+      "explanation": "가 无收音，ㄹ 写入词干的末音节，得到 갈。거예요 前要有空格。",
+      "tags": [
+        "计划"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L04-Q08",
+      "type": "single-choice",
+      "question": "살다 已有 ㄹ 收音，其常见计划形式是什么？",
+      "options": [
+        "살 거예요",
+        "살을 거예요",
+        "사을 거예요"
+      ],
+      "correctIndex": 0,
+      "explanation": "末尾已有 ㄹ，保留它，再接空格和 거예요。",
+      "tags": [
+        "计划"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L04-Q09",
+      "type": "single-choice",
+      "question": "「现在正在读书」需选择含 -고 있다 的形式。",
+      "options": [
+        "지금 읽었어요.",
+        "지금 읽을 거예요.",
+        "지금 읽고 있어요."
+      ],
+      "correctIndex": 2,
+      "explanation": "읽 + 고 있어요 描述正在进行的动作。题干的 지금 提供现在时间。",
+      "tags": [
+        "现在进行"
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "L04-Q10",
+      "type": "single-choice",
+      "question": "用过去进行表达「昨天八点正在运动」。",
+      "options": [
+        "어제 여덟 시에 운동할 거예요.",
+        "어제 여덟 시에 운동하고 있었어요.",
+        "어제 여덟 시에 운동하고 있어요."
+      ],
+      "correctIndex": 1,
+      "explanation": "운동하고 表进行结构，있었어요 把视角放到过去指定的时刻。",
+      "tags": [
+        "过去进行"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L04-Q11",
+      "type": "single-choice",
+      "question": "用 -아/어 있다 描述「朋友坐在椅子上」。",
+      "options": [
+        "친구가 의자에 앉아 있어요.",
+        "친구가 의자에 앉을 거예요.",
+        "친구가 의자에 앉아요."
+      ],
+      "correctIndex": 0,
+      "explanation": "앉아 있어요 着重坐下后保持坐姿。앉을 거예요 则是接下来要坐下。",
+      "tags": [
+        "结果状态"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L04-Q12",
+      "type": "single-choice",
+      "question": "哪句用 -아/어 있다 描述「门开着」？",
+      "options": [
+        "문을 열어요.",
+        "문을 열고 있어요.",
+        "문이 열려 있어요."
+      ],
+      "correctIndex": 2,
+      "explanation": "열리다 → 열려，后接 있어요，描述门的状态。열고 있어요 配 문을，强调正在开门。",
+      "tags": [
+        "结果对比"
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "L04-Q13",
+      "type": "single-choice",
+      "question": "「내일 학교에 가요.」这句中的时间是什么？",
+      "options": [
+        "说明昨天去过。",
+        "明天，有时可以这样表示已安排的行程。",
+        "必须是现在正在去。"
+      ],
+      "correctIndex": 1,
+      "explanation": "내일 给出明天的时间。-아요/-어요 是非过去形式，计划明确时可以描写未来行程。",
+      "tags": [
+        "非过去"
+      ],
+      "difficulty": 1
+    }
+  ]
+}
